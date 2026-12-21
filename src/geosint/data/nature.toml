@@ -1,0 +1,133 @@
+# Checks for scenes without text: land cover, climate zone, terrain and water, each against a cited source.
+# Thresholds are set by hand and not yet calibrated; the benchmark will fit them.
+
+[meta]
+updated = "2026-12-21"
+
+[landcover]
+source = "ESA WorldCover 10 m 2021 v200, Zanaga et al. 2022, doi:10.5281/zenodo.7254221 (CC BY 4.0)"
+url = "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_{tile}_Map.tif"
+tile_deg = 3
+radius_m = 2000  # area searched around a possible place
+present = 0.02  # share of the area: the class is there
+# Classes and words from the WorldCover Product User Manual v2.0, table 2. A clue names the class when its
+# label or attributes contain one of the words. "absent_fails": the class missing from the whole area
+# contradicts the clue (large, mappable features); for the rest a missing class is only "can't check".
+[landcover.class.10]
+name = "tree cover"
+words = ["tree", "trees", "forest", "wood", "woods", "woodland", "jungle", "rainforest", "conifer", "coniferous", "pine", "palm", "palms"]
+absent_fails = true
+[landcover.class.20]
+name = "shrubland"
+words = ["shrub", "shrubs", "shrubland", "bush", "bushes", "scrub", "maquis", "garrigue"]
+absent_fails = false
+[landcover.class.30]
+name = "grassland"
+words = ["grass", "grassland", "meadow", "meadows", "pasture", "prairie", "steppe", "savanna"]
+absent_fails = false
+[landcover.class.40]
+name = "cropland"
+words = ["crop", "crops", "cropland", "field", "fields", "farmland", "farm", "vineyard", "orchard", "paddy", "rice"]
+absent_fails = true
+[landcover.class.50]
+name = "built-up"
+words = ["building", "buildings", "houses", "street", "city", "town", "village", "urban", "settlement"]
+absent_fails = true
+[landcover.class.60]
+name = "bare or sparse vegetation"
+words = ["desert", "sand", "dune", "dunes", "bare", "rock", "rocky", "gravel", "scree"]
+absent_fails = false
+[landcover.class.70]
+name = "snow and ice"
+words = ["snow", "glacier", "ice", "icefield", "snowfield"]
+absent_fails = false  # seasonal snow is not in a yearly map
+[landcover.class.80]
+name = "permanent water"
+words = ["sea", "ocean", "lake", "river", "water", "canal", "pond", "reservoir", "bay", "lagoon", "fjord"]
+absent_fails = true
+[landcover.class.90]
+name = "herbaceous wetland"
+words = ["wetland", "marsh", "swamp", "reeds", "bog"]
+absent_fails = false
+[landcover.class.95]
+name = "mangroves"
+words = ["mangrove", "mangroves"]
+absent_fails = true
+[landcover.class.100]
+name = "moss and lichen"
+words = ["moss", "lichen", "tundra"]
+absent_fails = false
+
+[climate]
+source = "Köppen-Geiger class from 1991-2020 monthly means of ERA5 2 m temperature and precipitation (Open-Meteo archive, CC BY 4.0), rules of Peel, Finlayson, McMahon 2007, Hydrol. Earth Syst. Sci. 11, 1633-1644, table 1"
+url = "https://archive-api.open-meteo.com/v1/archive"
+start = "1991-01-01"
+end = "2020-12-31"
+# biome a model reads from vegetation -> Köppen classes it is compatible with (first letter, or first two)
+[climate.biome]
+tropical = ["A"]
+arid = ["BW", "BS"]
+mediterranean = ["Cs", "BS"]
+temperate = ["C", "D"]
+boreal = ["D", "ET"]
+tundra = ["E"]
+alpine = ["E", "D", "C"]
+
+[terrain]
+source = "AWS Terrain Tiles (Mapzen terrarium: SRTM, GMTED, ETOPO1 and others), relief classes after Meybeck, Green, Vörösmarty 2001, Mountain Research and Development 21(1), 34-45"
+url = "https://registry.opendata.aws/terrain-tiles/"
+# relief = highest minus lowest point within radius_m of the place
+[terrain.relief.mountains]
+radius_m = 15000
+pass_m = 500
+fail_m = 150
+[terrain.relief.hills]
+radius_m = 5000
+pass_m = 50
+fail_m = 15
+[terrain.relief.flat]
+radius_m = 2000
+pass_below_m = 30
+fail_above_m = 150
+[terrain.relief.valley]
+radius_m = 5000
+pass_m = 200
+fail_m = 50
+
+[water]
+source = "OpenStreetMap wiki: Key:water, Key:waterway, Tag:natural=coastline, Tag:natural=wetland (CC BY-SA 2.0)"
+url = "https://wiki.openstreetmap.org/wiki/Key:water"
+radius_m = 3000
+# water type a model reads -> Overpass selectors that map it; sea searches farther
+[water.type.sea]
+radius_m = 10000
+selectors = ['way["natural"="coastline"]']
+[water.type.lake]
+selectors = ['nwr["water"="lake"]', 'nwr["natural"="water"]["water"!~"river|canal|pond|reservoir"]']
+[water.type.river]
+selectors = ['way["waterway"="river"]', 'nwr["water"="river"]']
+[water.type.canal]
+selectors = ['way["waterway"="canal"]', 'nwr["water"="canal"]']
+[water.type.pond]
+selectors = ['nwr["water"="pond"]', 'nwr["natural"="water"]']
+[water.type.reservoir]
+selectors = ['nwr["water"="reservoir"]', 'nwr["landuse"="reservoir"]']
+[water.type.wetland]
+selectors = ['nwr["natural"="wetland"]']
+[water.type.salt]
+selectors = ['nwr["salt"="yes"]', 'nwr["water"="salt_pool"]', 'nwr["landuse"="salt_pond"]', 'nwr["natural"="water"]["salt"="yes"]']
+
+[satellite]
+# Snow seen in the photo, against the Sentinel-2 scene classification near the capture date.
+source = "Copernicus Sentinel-2 Level-2A scene classification (SCL, 20 m), Sen2Cor, via Element 84 Earth Search (Copernicus open licence)"
+url = "https://earth-search.aws.element84.com/v1/search"
+collection = "sentinel-2-c1-l2a"
+days = 3  # scenes this many days before and after the capture date
+max_cloud = 90  # scene cloud cover above this: not read
+radius_m = 500  # area read around the possible place
+min_clear = 0.6  # share of the area not cloud, cloud shadow or no data, needed to say there was no snow
+present = 0.05  # share of clear pixels: snow is there
+# SCL classes from the Sen2Cor Product Specification, L2A SCL legend.
+snow_class = 11  # snow or ice
+unclear = [0, 1, 3, 8, 9, 10]  # no data, saturated, cloud shadow, cloud medium, cloud high, thin cirrus
+words = ["snow", "snowy", "snowfield", "glacier", "ice", "icefield"]

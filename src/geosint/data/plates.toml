@@ -1,0 +1,52 @@
+# Licence plate cues. Curated; each entry cites its source.
+[meta]
+title = "licence plates"
+licence = "CC-BY-SA-4.0 (facts from Wikipedia, cited per entry)"
+updated = "2026-12-21"
+
+# Country code printed in the blue band of EU-format plates (Vienna Convention distinguishing signs).
+[band_codes]
+source = "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_European_Union"
+codes = { A = "AT", B = "BE", BG = "BG", CY = "CY", CZ = "CZ", D = "DE", DK = "DK", EST = "EE", E = "ES", FIN = "FI", F = "FR", GR = "GR", H = "HU", HR = "HR", IRL = "IE", I = "IT", LT = "LT", L = "LU", LV = "LV", M = "MT", NL = "NL", PL = "PL", P = "PT", RO = "RO", S = "SE", SK = "SK", SLO = "SI", N = "NO", BIH = "BA", TR = "TR", MNE = "ME", NMK = "MK", AL = "AL", SRB = "RS", UA = "UA", MD = "MD", IS = "IS", AND = "AD", MC = "MC", GBZ = "GI", UK = "GB", GB = "GB" }
+
+[[cue]]
+id = "yellow_front_and_rear"
+label = "yellow plates front and rear"
+countries = ["NL", "LU"]
+weight = 0.8
+source = "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_European_Union"
+
+[[cue]]
+id = "yellow_rear_white_front"
+label = "white front plate, yellow rear plate"
+countries = ["GB", "GI"]
+weight = 0.8
+source = "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_European_Union"
+
+[[cue]]
+id = "red_characters"
+label = "red characters on white plate"
+countries = ["BE"]
+weight = 0.8
+source = "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_European_Union"
+
+[[cue]]
+id = "blue_strip_both_sides"
+label = "blue strip on both sides"
+countries = ["IT"]
+weight = 0.7
+source = "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_European_Union"
+
+[[cue]]
+id = "red_border"
+label = "red border around plate"
+countries = ["DK"]
+weight = 0.6
+source = "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_European_Union"
+
+[[cue]]
+id = "eu_band"
+label = "blue EU band with stars"
+countries = ["AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GR", "HU", "HR", "IE", "IT", "LT", "LU", "LV", "MT", "NL", "PL", "PT", "RO", "SE", "SK", "SI"]
+weight = 0.6
+source = "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_European_Union"

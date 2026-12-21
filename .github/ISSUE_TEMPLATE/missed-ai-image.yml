@@ -1,0 +1,15 @@
+name: Missed AI image
+description: A generated image without a SYNTHETIC verdict
+labels: [authenticity]
+body:
+  - type: input
+    id: generator
+    attributes: {label: Generator and version, placeholder: "e.g. ComfyUI 0.3, FLUX.1 dev"}
+    validations: {required: true}
+  - type: input
+    id: image
+    attributes: {label: Public image URL, description: Original file, not a screenshot or re-encoded copy.}
+  - type: textarea
+    id: metadata
+    attributes: {label: Metadata, description: "Output of `exiftool -a -G1 image` or `geosint image --real --json`.", render: text}
+    validations: {required: true}

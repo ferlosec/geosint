@@ -1,0 +1,1788 @@
+{
+ "meta": {
+  "source": "Wikidata SPARQL: P297 (ISO 3166-1 alpha-2), P625 (coordinates), P1622 (driving side)",
+  "url": "https://query.wikidata.org/sparql",
+  "licence": "CC0-1.0",
+  "updated": "2026-12-21"
+ },
+ "countries": {
+  "AC": {
+   "name": "Ascension",
+   "lat": -7.9417,
+   "lon": -14.3625,
+   "driving": "left",
+   "wikidata": "Q31890709"
+  },
+  "AD": {
+   "name": "Andorra",
+   "lat": 42.5425,
+   "lon": 1.6,
+   "driving": "right",
+   "wikidata": "Q228"
+  },
+  "AE": {
+   "name": "United Arab Emirates",
+   "lat": 24.4,
+   "lon": 54.3,
+   "driving": "right",
+   "wikidata": "Q878"
+  },
+  "AF": {
+   "name": "Afghanistan",
+   "lat": 33.0,
+   "lon": 66.0,
+   "driving": "right",
+   "wikidata": "Q889"
+  },
+  "AG": {
+   "name": "Antigua and Barbuda",
+   "lat": 17.1167,
+   "lon": -61.85,
+   "driving": "left",
+   "wikidata": "Q781"
+  },
+  "AI": {
+   "name": "Anguilla",
+   "lat": 18.2272,
+   "lon": -63.0489,
+   "driving": "left",
+   "wikidata": "Q25228"
+  },
+  "AL": {
+   "name": "Albania",
+   "lat": 41.0,
+   "lon": 20.0,
+   "driving": "right",
+   "wikidata": "Q222"
+  },
+  "AM": {
+   "name": "Armenia",
+   "lat": 40.3833,
+   "lon": 44.95,
+   "driving": "right",
+   "wikidata": "Q399"
+  },
+  "AO": {
+   "name": "Angola",
+   "lat": -12.35,
+   "lon": 17.35,
+   "driving": "right",
+   "wikidata": "Q916"
+  },
+  "AQ": {
+   "name": "Antarctica",
+   "lat": -90.0,
+   "lon": 0.0,
+   "driving": "",
+   "wikidata": "Q51"
+  },
+  "AR": {
+   "name": "Argentina",
+   "lat": -34.0,
+   "lon": -64.0,
+   "driving": "right",
+   "wikidata": "Q414"
+  },
+  "AS": {
+   "name": "American Samoa",
+   "lat": -14.2958,
+   "lon": -170.7075,
+   "driving": "right",
+   "wikidata": "Q16641"
+  },
+  "AT": {
+   "name": "Austria",
+   "lat": 48.0,
+   "lon": 14.0,
+   "driving": "right",
+   "wikidata": "Q40"
+  },
+  "AU": {
+   "name": "Australia",
+   "lat": -25.0,
+   "lon": 133.0,
+   "driving": "left",
+   "wikidata": "Q408"
+  },
+  "AW": {
+   "name": "Aruba",
+   "lat": 12.515,
+   "lon": -69.975,
+   "driving": "right",
+   "wikidata": "Q21203"
+  },
+  "AX": {
+   "name": "Åland",
+   "lat": 60.25,
+   "lon": 20.0,
+   "driving": "right",
+   "wikidata": "Q5689"
+  },
+  "AZ": {
+   "name": "Azerbaijan",
+   "lat": 40.3,
+   "lon": 47.7,
+   "driving": "right",
+   "wikidata": "Q227"
+  },
+  "BA": {
+   "name": "Bosnia and Herzegovina",
+   "lat": 44.0,
+   "lon": 18.0,
+   "driving": "right",
+   "wikidata": "Q225"
+  },
+  "BB": {
+   "name": "Barbados",
+   "lat": 13.17,
+   "lon": -59.5525,
+   "driving": "left",
+   "wikidata": "Q244"
+  },
+  "BD": {
+   "name": "Bangladesh",
+   "lat": 24.0167,
+   "lon": 89.8667,
+   "driving": "left",
+   "wikidata": "Q902"
+  },
+  "BE": {
+   "name": "Belgium",
+   "lat": 50.6411,
+   "lon": 4.6681,
+   "driving": "right",
+   "wikidata": "Q31"
+  },
+  "BF": {
+   "name": "Burkina Faso",
+   "lat": 12.2667,
+   "lon": -2.0667,
+   "driving": "right",
+   "wikidata": "Q965"
+  },
+  "BG": {
+   "name": "Bulgaria",
+   "lat": 42.75,
+   "lon": 25.5,
+   "driving": "right",
+   "wikidata": "Q219"
+  },
+  "BH": {
+   "name": "Bahrain",
+   "lat": 26.0675,
+   "lon": 50.5511,
+   "driving": "right",
+   "wikidata": "Q398"
+  },
+  "BI": {
+   "name": "Burundi",
+   "lat": -3.6667,
+   "lon": 29.8167,
+   "driving": "right",
+   "wikidata": "Q967"
+  },
+  "BJ": {
+   "name": "Benin",
+   "lat": 8.8333,
+   "lon": 2.1833,
+   "driving": "right",
+   "wikidata": "Q962"
+  },
+  "BL": {
+   "name": "Saint Barthélemy",
+   "lat": 17.8977,
+   "lon": -62.8342,
+   "driving": "right",
+   "wikidata": "Q25362"
+  },
+  "BM": {
+   "name": "Bermuda",
+   "lat": 32.32,
+   "lon": -64.74,
+   "driving": "left",
+   "wikidata": "Q23635"
+  },
+  "BN": {
+   "name": "Brunei",
+   "lat": 4.4,
+   "lon": 114.5667,
+   "driving": "left",
+   "wikidata": "Q921"
+  },
+  "BO": {
+   "name": "Bolivia",
+   "lat": -17.0569,
+   "lon": -64.9912,
+   "driving": "right",
+   "wikidata": "Q750"
+  },
+  "BQ": {
+   "name": "Caribbean Netherlands",
+   "lat": 12.1833,
+   "lon": -68.2333,
+   "driving": "right",
+   "wikidata": "Q27561"
+  },
+  "BR": {
+   "name": "Brazil",
+   "lat": -14.0,
+   "lon": -53.0,
+   "driving": "right",
+   "wikidata": "Q155"
+  },
+  "BS": {
+   "name": "The Bahamas",
+   "lat": 25.0,
+   "lon": -77.4,
+   "driving": "left",
+   "wikidata": "Q778"
+  },
+  "BT": {
+   "name": "Bhutan",
+   "lat": 27.45,
+   "lon": 90.5,
+   "driving": "left",
+   "wikidata": "Q917"
+  },
+  "BV": {
+   "name": "Bouvet Island",
+   "lat": -54.42,
+   "lon": 3.36,
+   "driving": "",
+   "wikidata": "Q23408"
+  },
+  "BW": {
+   "name": "Botswana",
+   "lat": -22.2,
+   "lon": 23.7,
+   "driving": "left",
+   "wikidata": "Q963"
+  },
+  "BY": {
+   "name": "Belarus",
+   "lat": 53.5283,
+   "lon": 28.0467,
+   "driving": "right",
+   "wikidata": "Q184"
+  },
+  "BZ": {
+   "name": "Belize",
+   "lat": 17.0667,
+   "lon": -88.7,
+   "driving": "right",
+   "wikidata": "Q242"
+  },
+  "CA": {
+   "name": "Canada",
+   "lat": 56.0,
+   "lon": -109.0,
+   "driving": "right",
+   "wikidata": "Q16"
+  },
+  "CC": {
+   "name": "Cocos (Keeling) Islands",
+   "lat": -12.1175,
+   "lon": 96.895,
+   "driving": "left",
+   "wikidata": "Q36004"
+  },
+  "CD": {
+   "name": "Democratic Republic of the Congo",
+   "lat": -2.88,
+   "lon": 23.6561,
+   "driving": "right",
+   "wikidata": "Q974"
+  },
+  "CF": {
+   "name": "Central African Republic",
+   "lat": 6.7,
+   "lon": 20.9,
+   "driving": "right",
+   "wikidata": "Q929"
+  },
+  "CG": {
+   "name": "Republic of the Congo",
+   "lat": -0.75,
+   "lon": 15.3833,
+   "driving": "right",
+   "wikidata": "Q971"
+  },
+  "CH": {
+   "name": "Switzerland",
+   "lat": 46.7986,
+   "lon": 8.232,
+   "driving": "right",
+   "wikidata": "Q39"
+  },
+  "CI": {
+   "name": "Ivory Coast",
+   "lat": 8.0,
+   "lon": -6.0,
+   "driving": "right",
+   "wikidata": "Q1008"
+  },
+  "CK": {
+   "name": "Cook Islands",
+   "lat": -21.2,
+   "lon": -159.8,
+   "driving": "left",
+   "wikidata": "Q26988"
+  },
+  "CL": {
+   "name": "Chile",
+   "lat": -33.0,
+   "lon": -71.0,
+   "driving": "right",
+   "wikidata": "Q298"
+  },
+  "CM": {
+   "name": "Cameroon",
+   "lat": 5.1333,
+   "lon": 12.65,
+   "driving": "right",
+   "wikidata": "Q1009"
+  },
+  "CN": {
+   "name": "People's Republic of China",
+   "lat": 35.8447,
+   "lon": 103.4519,
+   "driving": "right",
+   "wikidata": "Q148"
+  },
+  "CO": {
+   "name": "Colombia",
+   "lat": 4.0,
+   "lon": -73.25,
+   "driving": "right",
+   "wikidata": "Q739"
+  },
+  "CP": {
+   "name": "Clipperton Island",
+   "lat": 10.2939,
+   "lon": -109.2172,
+   "driving": "",
+   "wikidata": "Q161258"
+  },
+  "CQ": {
+   "name": "Sark",
+   "lat": 49.4331,
+   "lon": -2.3608,
+   "driving": "left",
+   "wikidata": "Q3405693"
+  },
+  "CR": {
+   "name": "Costa Rica",
+   "lat": 10.0,
+   "lon": -84.0,
+   "driving": "right",
+   "wikidata": "Q800"
+  },
+  "CU": {
+   "name": "Cuba",
+   "lat": 22.0,
+   "lon": -79.5,
+   "driving": "right",
+   "wikidata": "Q241"
+  },
+  "CV": {
+   "name": "Cape Verde",
+   "lat": 15.3,
+   "lon": -23.7,
+   "driving": "right",
+   "wikidata": "Q1011"
+  },
+  "CW": {
+   "name": "Curaçao",
+   "lat": 12.2,
+   "lon": -69.0,
+   "driving": "right",
+   "wikidata": "Q25279"
+  },
+  "CX": {
+   "name": "Christmas Island",
+   "lat": -10.49,
+   "lon": 105.6275,
+   "driving": "left",
+   "wikidata": "Q31063"
+  },
+  "CY": {
+   "name": "Cyprus",
+   "lat": 35.0,
+   "lon": 33.0,
+   "driving": "left",
+   "wikidata": "Q229"
+  },
+  "CZ": {
+   "name": "Czech Republic",
+   "lat": 50.0,
+   "lon": 15.0,
+   "driving": "right",
+   "wikidata": "Q213"
+  },
+  "DE": {
+   "name": "Germany",
+   "lat": 51.0,
+   "lon": 10.0,
+   "driving": "right",
+   "wikidata": "Q183"
+  },
+  "DJ": {
+   "name": "Djibouti",
+   "lat": 11.8,
+   "lon": 42.4333,
+   "driving": "right",
+   "wikidata": "Q977"
+  },
+  "DK": {
+   "name": "Denmark",
+   "lat": 56.0,
+   "lon": 10.0,
+   "driving": "right",
+   "wikidata": "Q35"
+  },
+  "DM": {
+   "name": "Dominica",
+   "lat": 15.4167,
+   "lon": -61.3333,
+   "driving": "left",
+   "wikidata": "Q784"
+  },
+  "DO": {
+   "name": "Dominican Republic",
+   "lat": 18.8,
+   "lon": -70.2,
+   "driving": "right",
+   "wikidata": "Q786"
+  },
+  "DZ": {
+   "name": "Algeria",
+   "lat": 28.0,
+   "lon": 1.0,
+   "driving": "right",
+   "wikidata": "Q262"
+  },
+  "EC": {
+   "name": "Ecuador",
+   "lat": -1.0,
+   "lon": -78.0,
+   "driving": "right",
+   "wikidata": "Q736"
+  },
+  "EE": {
+   "name": "Estonia",
+   "lat": 59.0,
+   "lon": 26.0,
+   "driving": "right",
+   "wikidata": "Q191"
+  },
+  "EG": {
+   "name": "Egypt",
+   "lat": 27.0,
+   "lon": 29.0,
+   "driving": "right",
+   "wikidata": "Q79"
+  },
+  "EH": {
+   "name": "Western Sahara",
+   "lat": 25.0,
+   "lon": -13.0,
+   "driving": "right",
+   "wikidata": "Q6250"
+  },
+  "ER": {
+   "name": "Eritrea",
+   "lat": 15.4833,
+   "lon": 38.25,
+   "driving": "right",
+   "wikidata": "Q986"
+  },
+  "ES": {
+   "name": "Spain",
+   "lat": 40.2,
+   "lon": -3.5,
+   "driving": "right",
+   "wikidata": "Q29"
+  },
+  "ET": {
+   "name": "Ethiopia",
+   "lat": 9.0,
+   "lon": 40.0,
+   "driving": "right",
+   "wikidata": "Q115"
+  },
+  "FI": {
+   "name": "Finland",
+   "lat": 65.0,
+   "lon": 27.0,
+   "driving": "right",
+   "wikidata": "Q33"
+  },
+  "FJ": {
+   "name": "Fiji",
+   "lat": -18.0,
+   "lon": 178.0,
+   "driving": "left",
+   "wikidata": "Q712"
+  },
+  "FK": {
+   "name": "Falkland Islands",
+   "lat": -51.73,
+   "lon": -59.22,
+   "driving": "left",
+   "wikidata": "Q9648"
+  },
+  "FM": {
+   "name": "Federated States of Micronesia",
+   "lat": 6.9167,
+   "lon": 158.1833,
+   "driving": "right",
+   "wikidata": "Q702"
+  },
+  "FO": {
+   "name": "Faroe Islands",
+   "lat": 61.9699,
+   "lon": -6.8445,
+   "driving": "right",
+   "wikidata": "Q4628"
+  },
+  "FR": {
+   "name": "France",
+   "lat": 47.0,
+   "lon": 2.0,
+   "driving": "right",
+   "wikidata": "Q142"
+  },
+  "GA": {
+   "name": "Gabon",
+   "lat": -0.6833,
+   "lon": 11.5,
+   "driving": "right",
+   "wikidata": "Q1000"
+  },
+  "GB": {
+   "name": "United Kingdom",
+   "lat": 54.6,
+   "lon": -2.0,
+   "driving": "left",
+   "wikidata": "Q145"
+  },
+  "GD": {
+   "name": "Grenada",
+   "lat": 12.1,
+   "lon": -61.7,
+   "driving": "left",
+   "wikidata": "Q769"
+  },
+  "GE": {
+   "name": "Georgia",
+   "lat": 42.0,
+   "lon": 44.0,
+   "driving": "right",
+   "wikidata": "Q230"
+  },
+  "GF": {
+   "name": "French Guiana",
+   "lat": 4.0,
+   "lon": -53.0,
+   "driving": "right",
+   "wikidata": "Q3769"
+  },
+  "GG": {
+   "name": "Guernsey",
+   "lat": 49.45,
+   "lon": -2.5833,
+   "driving": "left",
+   "wikidata": "Q25230"
+  },
+  "GH": {
+   "name": "Ghana",
+   "lat": 7.9465,
+   "lon": -1.0232,
+   "driving": "right",
+   "wikidata": "Q117"
+  },
+  "GI": {
+   "name": "Gibraltar",
+   "lat": 36.14,
+   "lon": -5.35,
+   "driving": "right",
+   "wikidata": "Q1410"
+  },
+  "GL": {
+   "name": "Greenland",
+   "lat": 72.0,
+   "lon": -40.0,
+   "driving": "right",
+   "wikidata": "Q223"
+  },
+  "GM": {
+   "name": "The Gambia",
+   "lat": 13.5,
+   "lon": -15.5,
+   "driving": "right",
+   "wikidata": "Q1005"
+  },
+  "GN": {
+   "name": "Guinea",
+   "lat": 10.0,
+   "lon": -11.0,
+   "driving": "right",
+   "wikidata": "Q1006"
+  },
+  "GP": {
+   "name": "Guadeloupe",
+   "lat": 16.25,
+   "lon": -61.5,
+   "driving": "right",
+   "wikidata": "Q17012"
+  },
+  "GQ": {
+   "name": "Equatorial Guinea",
+   "lat": 1.5,
+   "lon": 10.0,
+   "driving": "right",
+   "wikidata": "Q983"
+  },
+  "GR": {
+   "name": "Greece",
+   "lat": 38.5,
+   "lon": 23.0,
+   "driving": "right",
+   "wikidata": "Q41"
+  },
+  "GS": {
+   "name": "South Georgia and the South Sandwich Islands",
+   "lat": -54.25,
+   "lon": -36.75,
+   "driving": "left",
+   "wikidata": "Q35086"
+  },
+  "GT": {
+   "name": "Guatemala",
+   "lat": 15.5,
+   "lon": -90.25,
+   "driving": "right",
+   "wikidata": "Q774"
+  },
+  "GU": {
+   "name": "Guam",
+   "lat": 13.5,
+   "lon": 144.8,
+   "driving": "right",
+   "wikidata": "Q16635"
+  },
+  "GW": {
+   "name": "Guinea-Bissau",
+   "lat": 12.0,
+   "lon": -15.0,
+   "driving": "right",
+   "wikidata": "Q1007"
+  },
+  "GY": {
+   "name": "Guyana",
+   "lat": 5.7333,
+   "lon": -59.3167,
+   "driving": "left",
+   "wikidata": "Q734"
+  },
+  "HK": {
+   "name": "Hong Kong",
+   "lat": 22.2783,
+   "lon": 114.1586,
+   "driving": "left",
+   "wikidata": "Q8646"
+  },
+  "HM": {
+   "name": "Heard Island and McDonald Islands",
+   "lat": -53.0783,
+   "lon": 73.5075,
+   "driving": "",
+   "wikidata": "Q131198"
+  },
+  "HN": {
+   "name": "Honduras",
+   "lat": 14.6333,
+   "lon": -86.8167,
+   "driving": "right",
+   "wikidata": "Q783"
+  },
+  "HR": {
+   "name": "Croatia",
+   "lat": 45.25,
+   "lon": 15.4667,
+   "driving": "right",
+   "wikidata": "Q224"
+  },
+  "HT": {
+   "name": "Haiti",
+   "lat": 19.0,
+   "lon": -72.8,
+   "driving": "right",
+   "wikidata": "Q790"
+  },
+  "HU": {
+   "name": "Hungary",
+   "lat": 47.0,
+   "lon": 19.0,
+   "driving": "right",
+   "wikidata": "Q28"
+  },
+  "ID": {
+   "name": "Indonesia",
+   "lat": -2.0,
+   "lon": 118.0,
+   "driving": "left",
+   "wikidata": "Q252"
+  },
+  "IE": {
+   "name": "Republic of Ireland",
+   "lat": 53.0,
+   "lon": -8.0,
+   "driving": "left",
+   "wikidata": "Q27"
+  },
+  "IL": {
+   "name": "Israel",
+   "lat": 31.0,
+   "lon": 35.0,
+   "driving": "right",
+   "wikidata": "Q801"
+  },
+  "IM": {
+   "name": "Isle of Man",
+   "lat": 54.235,
+   "lon": -4.525,
+   "driving": "left",
+   "wikidata": "Q9676"
+  },
+  "IN": {
+   "name": "India",
+   "lat": 22.8,
+   "lon": 83.0,
+   "driving": "left",
+   "wikidata": "Q668"
+  },
+  "IO": {
+   "name": "British Indian Ocean Territory",
+   "lat": -6.0,
+   "lon": 71.5,
+   "driving": "right",
+   "wikidata": "Q43448"
+  },
+  "IQ": {
+   "name": "Iraq",
+   "lat": 33.0,
+   "lon": 43.0,
+   "driving": "right",
+   "wikidata": "Q796"
+  },
+  "IR": {
+   "name": "Iran",
+   "lat": 32.0,
+   "lon": 53.0,
+   "driving": "right",
+   "wikidata": "Q794"
+  },
+  "IS": {
+   "name": "Iceland",
+   "lat": 65.0,
+   "lon": -19.0,
+   "driving": "right",
+   "wikidata": "Q189"
+  },
+  "IT": {
+   "name": "Italy",
+   "lat": 42.5,
+   "lon": 12.5,
+   "driving": "right",
+   "wikidata": "Q38"
+  },
+  "JE": {
+   "name": "Jersey",
+   "lat": 49.19,
+   "lon": -2.11,
+   "driving": "left",
+   "wikidata": "Q785"
+  },
+  "JM": {
+   "name": "Jamaica",
+   "lat": 18.18,
+   "lon": -77.4,
+   "driving": "left",
+   "wikidata": "Q766"
+  },
+  "JO": {
+   "name": "Jordan",
+   "lat": 31.2,
+   "lon": 36.5,
+   "driving": "right",
+   "wikidata": "Q810"
+  },
+  "JP": {
+   "name": "Japan",
+   "lat": 35.0,
+   "lon": 136.0,
+   "driving": "left",
+   "wikidata": "Q17"
+  },
+  "KE": {
+   "name": "Kenya",
+   "lat": 0.1,
+   "lon": 38.0,
+   "driving": "left",
+   "wikidata": "Q114"
+  },
+  "KG": {
+   "name": "Kyrgyzstan",
+   "lat": 41.0,
+   "lon": 75.0,
+   "driving": "right",
+   "wikidata": "Q813"
+  },
+  "KH": {
+   "name": "Cambodia",
+   "lat": 12.5,
+   "lon": 105.0,
+   "driving": "right",
+   "wikidata": "Q424"
+  },
+  "KI": {
+   "name": "Kiribati",
+   "lat": 1.4667,
+   "lon": 173.0333,
+   "driving": "left",
+   "wikidata": "Q710"
+  },
+  "KM": {
+   "name": "Comoros",
+   "lat": -12.3,
+   "lon": 43.7,
+   "driving": "right",
+   "wikidata": "Q970"
+  },
+  "KN": {
+   "name": "Saint Kitts and Nevis",
+   "lat": 17.2717,
+   "lon": -62.6667,
+   "driving": "left",
+   "wikidata": "Q763"
+  },
+  "KP": {
+   "name": "North Korea",
+   "lat": 40.0,
+   "lon": 127.0,
+   "driving": "right",
+   "wikidata": "Q423"
+  },
+  "KR": {
+   "name": "South Korea",
+   "lat": 36.0,
+   "lon": 128.0,
+   "driving": "right",
+   "wikidata": "Q884"
+  },
+  "KW": {
+   "name": "Kuwait",
+   "lat": 29.1667,
+   "lon": 47.6,
+   "driving": "right",
+   "wikidata": "Q817"
+  },
+  "KY": {
+   "name": "Cayman Islands",
+   "lat": 19.5,
+   "lon": -80.5,
+   "driving": "left",
+   "wikidata": "Q5785"
+  },
+  "KZ": {
+   "name": "Kazakhstan",
+   "lat": 48.0,
+   "lon": 68.0,
+   "driving": "right",
+   "wikidata": "Q232"
+  },
+  "LA": {
+   "name": "Laos",
+   "lat": 18.2,
+   "lon": 104.1,
+   "driving": "right",
+   "wikidata": "Q819"
+  },
+  "LB": {
+   "name": "Lebanon",
+   "lat": 33.8333,
+   "lon": 35.7667,
+   "driving": "right",
+   "wikidata": "Q822"
+  },
+  "LC": {
+   "name": "Saint Lucia",
+   "lat": 13.8833,
+   "lon": -60.9667,
+   "driving": "left",
+   "wikidata": "Q760"
+  },
+  "LI": {
+   "name": "Liechtenstein",
+   "lat": 47.145,
+   "lon": 9.5539,
+   "driving": "right",
+   "wikidata": "Q347"
+  },
+  "LK": {
+   "name": "Sri Lanka",
+   "lat": 7.0,
+   "lon": 81.0,
+   "driving": "left",
+   "wikidata": "Q854"
+  },
+  "LR": {
+   "name": "Liberia",
+   "lat": 6.5333,
+   "lon": -9.75,
+   "driving": "right",
+   "wikidata": "Q1014"
+  },
+  "LS": {
+   "name": "Lesotho",
+   "lat": -29.55,
+   "lon": 28.25,
+   "driving": "left",
+   "wikidata": "Q1013"
+  },
+  "LT": {
+   "name": "Lithuania",
+   "lat": 55.2,
+   "lon": 24.0,
+   "driving": "right",
+   "wikidata": "Q37"
+  },
+  "LU": {
+   "name": "Luxembourg",
+   "lat": 49.77,
+   "lon": 6.13,
+   "driving": "right",
+   "wikidata": "Q32"
+  },
+  "LV": {
+   "name": "Latvia",
+   "lat": 57.0,
+   "lon": 25.0,
+   "driving": "right",
+   "wikidata": "Q211"
+  },
+  "LY": {
+   "name": "Libya",
+   "lat": 27.0,
+   "lon": 17.0,
+   "driving": "right",
+   "wikidata": "Q1016"
+  },
+  "MA": {
+   "name": "Morocco",
+   "lat": 32.0,
+   "lon": -6.0,
+   "driving": "right",
+   "wikidata": "Q1028"
+  },
+  "MC": {
+   "name": "Monaco",
+   "lat": 43.7311,
+   "lon": 7.42,
+   "driving": "right",
+   "wikidata": "Q235"
+  },
+  "MD": {
+   "name": "Moldova",
+   "lat": 47.25,
+   "lon": 28.5167,
+   "driving": "right",
+   "wikidata": "Q217"
+  },
+  "ME": {
+   "name": "Montenegro",
+   "lat": 42.7667,
+   "lon": 19.2167,
+   "driving": "right",
+   "wikidata": "Q236"
+  },
+  "MF": {
+   "name": "Saint-Martin",
+   "lat": 18.0753,
+   "lon": -63.06,
+   "driving": "right",
+   "wikidata": "Q126125"
+  },
+  "MG": {
+   "name": "Madagascar",
+   "lat": -20.0,
+   "lon": 47.0,
+   "driving": "right",
+   "wikidata": "Q1019"
+  },
+  "MH": {
+   "name": "Marshall Islands",
+   "lat": 9.82,
+   "lon": 169.29,
+   "driving": "right",
+   "wikidata": "Q709"
+  },
+  "MK": {
+   "name": "North Macedonia",
+   "lat": 41.65,
+   "lon": 21.7167,
+   "driving": "right",
+   "wikidata": "Q221"
+  },
+  "ML": {
+   "name": "Mali",
+   "lat": 17.0,
+   "lon": -4.0,
+   "driving": "right",
+   "wikidata": "Q912"
+  },
+  "MM": {
+   "name": "Myanmar",
+   "lat": 22.0,
+   "lon": 96.0,
+   "driving": "right",
+   "wikidata": "Q836"
+  },
+  "MN": {
+   "name": "Mongolia",
+   "lat": 46.0,
+   "lon": 105.0,
+   "driving": "right",
+   "wikidata": "Q711"
+  },
+  "MO": {
+   "name": "Macau",
+   "lat": 22.19,
+   "lon": 113.5381,
+   "driving": "left",
+   "wikidata": "Q14773"
+  },
+  "MP": {
+   "name": "Northern Mariana Islands",
+   "lat": 16.705,
+   "lon": 145.78,
+   "driving": "right",
+   "wikidata": "Q16644"
+  },
+  "MQ": {
+   "name": "Martinique",
+   "lat": 14.65,
+   "lon": -61.015,
+   "driving": "right",
+   "wikidata": "Q17054"
+  },
+  "MR": {
+   "name": "Mauritania",
+   "lat": 21.0,
+   "lon": -11.0,
+   "driving": "right",
+   "wikidata": "Q1025"
+  },
+  "MS": {
+   "name": "Montserrat",
+   "lat": 16.75,
+   "lon": -62.2,
+   "driving": "left",
+   "wikidata": "Q13353"
+  },
+  "MT": {
+   "name": "Malta",
+   "lat": 35.9,
+   "lon": 14.4,
+   "driving": "left",
+   "wikidata": "Q233"
+  },
+  "MU": {
+   "name": "Mauritius",
+   "lat": -20.2,
+   "lon": 57.5,
+   "driving": "left",
+   "wikidata": "Q1027"
+  },
+  "MV": {
+   "name": "Maldives",
+   "lat": 4.18,
+   "lon": 73.51,
+   "driving": "left",
+   "wikidata": "Q826"
+  },
+  "MW": {
+   "name": "Malawi",
+   "lat": -13.0,
+   "lon": 34.0,
+   "driving": "left",
+   "wikidata": "Q1020"
+  },
+  "MX": {
+   "name": "Mexico",
+   "lat": 23.0,
+   "lon": -102.0,
+   "driving": "right",
+   "wikidata": "Q96"
+  },
+  "MY": {
+   "name": "Malaysia",
+   "lat": 3.7805,
+   "lon": 102.3144,
+   "driving": "left",
+   "wikidata": "Q833"
+  },
+  "MZ": {
+   "name": "Mozambique",
+   "lat": -19.0,
+   "lon": 35.0,
+   "driving": "left",
+   "wikidata": "Q1029"
+  },
+  "NA": {
+   "name": "Namibia",
+   "lat": -23.0,
+   "lon": 17.0,
+   "driving": "left",
+   "wikidata": "Q1030"
+  },
+  "NC": {
+   "name": "New Caledonia",
+   "lat": -21.25,
+   "lon": 165.3,
+   "driving": "right",
+   "wikidata": "Q33788"
+  },
+  "NE": {
+   "name": "Niger",
+   "lat": 17.0,
+   "lon": 10.0,
+   "driving": "right",
+   "wikidata": "Q1032"
+  },
+  "NF": {
+   "name": "Norfolk Island",
+   "lat": -29.0333,
+   "lon": 167.9497,
+   "driving": "left",
+   "wikidata": "Q31057"
+  },
+  "NG": {
+   "name": "Nigeria",
+   "lat": 9.0,
+   "lon": 8.0,
+   "driving": "right",
+   "wikidata": "Q1033"
+  },
+  "NI": {
+   "name": "Nicaragua",
+   "lat": 13.0,
+   "lon": -85.0,
+   "driving": "right",
+   "wikidata": "Q811"
+  },
+  "NL": {
+   "name": "Kingdom of the Netherlands",
+   "lat": 52.3667,
+   "lon": 4.8833,
+   "driving": "right",
+   "wikidata": "Q29999"
+  },
+  "NO": {
+   "name": "Norway",
+   "lat": 59.9333,
+   "lon": 10.6833,
+   "driving": "right",
+   "wikidata": "Q20"
+  },
+  "NP": {
+   "name": "Nepal",
+   "lat": 28.0,
+   "lon": 84.0,
+   "driving": "left",
+   "wikidata": "Q837"
+  },
+  "NR": {
+   "name": "Nauru",
+   "lat": -0.5275,
+   "lon": 166.935,
+   "driving": "left",
+   "wikidata": "Q697"
+  },
+  "NU": {
+   "name": "Niue",
+   "lat": -19.05,
+   "lon": -169.9167,
+   "driving": "left",
+   "wikidata": "Q34020"
+  },
+  "NZ": {
+   "name": "New Zealand",
+   "lat": -41.2,
+   "lon": 174.0,
+   "driving": "left",
+   "wikidata": "Q664"
+  },
+  "OM": {
+   "name": "Oman",
+   "lat": 21.0,
+   "lon": 57.0,
+   "driving": "right",
+   "wikidata": "Q842"
+  },
+  "PA": {
+   "name": "Panama",
+   "lat": 8.6167,
+   "lon": -80.3667,
+   "driving": "right",
+   "wikidata": "Q804"
+  },
+  "PE": {
+   "name": "Peru",
+   "lat": -9.4,
+   "lon": -76.0,
+   "driving": "right",
+   "wikidata": "Q419"
+  },
+  "PF": {
+   "name": "French Polynesia",
+   "lat": -17.7,
+   "lon": -149.4,
+   "driving": "right",
+   "wikidata": "Q30971"
+  },
+  "PG": {
+   "name": "Papua New Guinea",
+   "lat": -6.3,
+   "lon": 147.0,
+   "driving": "left",
+   "wikidata": "Q691"
+  },
+  "PH": {
+   "name": "Philippines",
+   "lat": 12.0,
+   "lon": 123.0,
+   "driving": "right",
+   "wikidata": "Q928"
+  },
+  "PK": {
+   "name": "Pakistan",
+   "lat": 30.0,
+   "lon": 71.0,
+   "driving": "left",
+   "wikidata": "Q843"
+  },
+  "PL": {
+   "name": "Poland",
+   "lat": 52.0,
+   "lon": 19.0,
+   "driving": "right",
+   "wikidata": "Q36"
+  },
+  "PM": {
+   "name": "Saint Pierre and Miquelon",
+   "lat": 46.85,
+   "lon": -56.3,
+   "driving": "right",
+   "wikidata": "Q34617"
+  },
+  "PN": {
+   "name": "Pitcairn Islands",
+   "lat": -25.0678,
+   "lon": -130.1046,
+   "driving": "left",
+   "wikidata": "Q35672"
+  },
+  "PR": {
+   "name": "Puerto Rico",
+   "lat": 18.25,
+   "lon": -66.5,
+   "driving": "right",
+   "wikidata": "Q1183"
+  },
+  "PS": {
+   "name": "Palestine",
+   "lat": 32.0,
+   "lon": 35.25,
+   "driving": "right",
+   "wikidata": "Q219060"
+  },
+  "PT": {
+   "name": "Portugal",
+   "lat": 38.7,
+   "lon": -9.1833,
+   "driving": "right",
+   "wikidata": "Q45"
+  },
+  "PW": {
+   "name": "Palau",
+   "lat": 7.4667,
+   "lon": 134.55,
+   "driving": "right",
+   "wikidata": "Q695"
+  },
+  "PY": {
+   "name": "Paraguay",
+   "lat": -23.5,
+   "lon": -58.0,
+   "driving": "right",
+   "wikidata": "Q733"
+  },
+  "QA": {
+   "name": "Qatar",
+   "lat": 25.2695,
+   "lon": 51.2128,
+   "driving": "right",
+   "wikidata": "Q846"
+  },
+  "RE": {
+   "name": "Réunion",
+   "lat": -21.1144,
+   "lon": 55.5325,
+   "driving": "right",
+   "wikidata": "Q17070"
+  },
+  "RO": {
+   "name": "Romania",
+   "lat": 46.0,
+   "lon": 25.0,
+   "driving": "right",
+   "wikidata": "Q218"
+  },
+  "RS": {
+   "name": "Serbia",
+   "lat": 43.95,
+   "lon": 20.9333,
+   "driving": "right",
+   "wikidata": "Q403"
+  },
+  "RU": {
+   "name": "Russia",
+   "lat": 66.4167,
+   "lon": 94.25,
+   "driving": "right",
+   "wikidata": "Q159"
+  },
+  "RW": {
+   "name": "Rwanda",
+   "lat": -2.0,
+   "lon": 30.0,
+   "driving": "right",
+   "wikidata": "Q1037"
+  },
+  "SA": {
+   "name": "Saudi Arabia",
+   "lat": 23.7167,
+   "lon": 44.1167,
+   "driving": "right",
+   "wikidata": "Q851"
+  },
+  "SB": {
+   "name": "Solomon Islands",
+   "lat": -9.4667,
+   "lon": 159.8167,
+   "driving": "left",
+   "wikidata": "Q685"
+  },
+  "SC": {
+   "name": "Seychelles",
+   "lat": -7.1,
+   "lon": 52.7667,
+   "driving": "left",
+   "wikidata": "Q1042"
+  },
+  "SD": {
+   "name": "Sudan",
+   "lat": 15.0,
+   "lon": 32.0,
+   "driving": "right",
+   "wikidata": "Q1049"
+  },
+  "SE": {
+   "name": "Sweden",
+   "lat": 61.0,
+   "lon": 15.0,
+   "driving": "right",
+   "wikidata": "Q34"
+  },
+  "SG": {
+   "name": "Singapore",
+   "lat": 1.3,
+   "lon": 103.8,
+   "driving": "left",
+   "wikidata": "Q334"
+  },
+  "SH": {
+   "name": "Saint Helena, Ascension and Tristan da Cunha",
+   "lat": -15.9245,
+   "lon": -5.7181,
+   "driving": "left",
+   "wikidata": "Q192184"
+  },
+  "SI": {
+   "name": "Slovenia",
+   "lat": 46.0,
+   "lon": 15.0,
+   "driving": "right",
+   "wikidata": "Q215"
+  },
+  "SJ": {
+   "name": "Svalbard and Jan Mayen",
+   "lat": 78.6352,
+   "lon": 21.9939,
+   "driving": "right",
+   "wikidata": "Q842829"
+  },
+  "SK": {
+   "name": "Slovakia",
+   "lat": 48.7,
+   "lon": 19.7,
+   "driving": "right",
+   "wikidata": "Q214"
+  },
+  "SL": {
+   "name": "Sierra Leone",
+   "lat": 8.5,
+   "lon": -12.1,
+   "driving": "right",
+   "wikidata": "Q1044"
+  },
+  "SM": {
+   "name": "San Marino",
+   "lat": 43.9333,
+   "lon": 12.4667,
+   "driving": "right",
+   "wikidata": "Q238"
+  },
+  "SN": {
+   "name": "Senegal",
+   "lat": 14.3667,
+   "lon": -14.2833,
+   "driving": "right",
+   "wikidata": "Q1041"
+  },
+  "SO": {
+   "name": "Somalia",
+   "lat": 6.0,
+   "lon": 47.0,
+   "driving": "right",
+   "wikidata": "Q1045"
+  },
+  "SR": {
+   "name": "Suriname",
+   "lat": 4.0,
+   "lon": -56.0,
+   "driving": "left",
+   "wikidata": "Q730"
+  },
+  "SS": {
+   "name": "South Sudan",
+   "lat": 7.0,
+   "lon": 30.0,
+   "driving": "right",
+   "wikidata": "Q958"
+  },
+  "ST": {
+   "name": "São Tomé and Príncipe",
+   "lat": 0.3167,
+   "lon": 6.6,
+   "driving": "right",
+   "wikidata": "Q1039"
+  },
+  "SV": {
+   "name": "El Salvador",
+   "lat": 13.6689,
+   "lon": -88.8661,
+   "driving": "right",
+   "wikidata": "Q792"
+  },
+  "SX": {
+   "name": "Sint Maarten",
+   "lat": 18.0319,
+   "lon": -63.0678,
+   "driving": "right",
+   "wikidata": "Q26273"
+  },
+  "SY": {
+   "name": "Syria",
+   "lat": 35.2167,
+   "lon": 38.5833,
+   "driving": "right",
+   "wikidata": "Q858"
+  },
+  "SZ": {
+   "name": "Eswatini",
+   "lat": -26.4833,
+   "lon": 31.4333,
+   "driving": "left",
+   "wikidata": "Q1050"
+  },
+  "TA": {
+   "name": "Tristan da Cunha",
+   "lat": -37.1128,
+   "lon": -12.2834,
+   "driving": "left",
+   "wikidata": "Q34625512"
+  },
+  "TC": {
+   "name": "Turks and Caicos Islands",
+   "lat": 21.78,
+   "lon": -71.8,
+   "driving": "left",
+   "wikidata": "Q18221"
+  },
+  "TD": {
+   "name": "Chad",
+   "lat": 15.4667,
+   "lon": 19.4,
+   "driving": "right",
+   "wikidata": "Q657"
+  },
+  "TF": {
+   "name": "French Southern and Antarctic Lands",
+   "lat": -43.0,
+   "lon": 67.0,
+   "driving": "right",
+   "wikidata": "Q129003"
+  },
+  "TG": {
+   "name": "Togo",
+   "lat": 8.25,
+   "lon": 1.1833,
+   "driving": "right",
+   "wikidata": "Q945"
+  },
+  "TH": {
+   "name": "Thailand",
+   "lat": 14.0,
+   "lon": 101.0,
+   "driving": "left",
+   "wikidata": "Q869"
+  },
+  "TJ": {
+   "name": "Tajikistan",
+   "lat": 38.5833,
+   "lon": 71.3667,
+   "driving": "right",
+   "wikidata": "Q863"
+  },
+  "TK": {
+   "name": "Tokelau",
+   "lat": -9.1667,
+   "lon": -171.8333,
+   "driving": "left",
+   "wikidata": "Q36823"
+  },
+  "TL": {
+   "name": "Timor-Leste",
+   "lat": -8.9667,
+   "lon": 125.75,
+   "driving": "left",
+   "wikidata": "Q574"
+  },
+  "TM": {
+   "name": "Turkmenistan",
+   "lat": 39.0,
+   "lon": 60.0,
+   "driving": "right",
+   "wikidata": "Q874"
+  },
+  "TN": {
+   "name": "Tunisia",
+   "lat": 34.0,
+   "lon": 10.0,
+   "driving": "right",
+   "wikidata": "Q948"
+  },
+  "TO": {
+   "name": "Tonga",
+   "lat": -20.5878,
+   "lon": -174.8103,
+   "driving": "left",
+   "wikidata": "Q678"
+  },
+  "TR": {
+   "name": "Turkey",
+   "lat": 39.0,
+   "lon": 36.0,
+   "driving": "right",
+   "wikidata": "Q43"
+  },
+  "TT": {
+   "name": "Trinidad and Tobago",
+   "lat": 10.6667,
+   "lon": -61.5167,
+   "driving": "left",
+   "wikidata": "Q754"
+  },
+  "TV": {
+   "name": "Tuvalu",
+   "lat": -7.475,
+   "lon": 178.0056,
+   "driving": "left",
+   "wikidata": "Q672"
+  },
+  "TW": {
+   "name": "Taiwan",
+   "lat": 24.0,
+   "lon": 121.0,
+   "driving": "right",
+   "wikidata": "Q865"
+  },
+  "TZ": {
+   "name": "Tanzania",
+   "lat": -6.3069,
+   "lon": 34.8539,
+   "driving": "left",
+   "wikidata": "Q924"
+  },
+  "UA": {
+   "name": "Ukraine",
+   "lat": 49.0,
+   "lon": 32.0,
+   "driving": "right",
+   "wikidata": "Q212"
+  },
+  "UG": {
+   "name": "Uganda",
+   "lat": 1.28,
+   "lon": 32.39,
+   "driving": "left",
+   "wikidata": "Q1036"
+  },
+  "UM": {
+   "name": "United States Minor Outlying Islands",
+   "lat": 19.3,
+   "lon": 166.6333,
+   "driving": "right",
+   "wikidata": "Q16645"
+  },
+  "US": {
+   "name": "United States",
+   "lat": 39.8282,
+   "lon": -98.5795,
+   "driving": "right",
+   "wikidata": "Q30"
+  },
+  "UY": {
+   "name": "Uruguay",
+   "lat": -33.0,
+   "lon": -56.0,
+   "driving": "right",
+   "wikidata": "Q77"
+  },
+  "UZ": {
+   "name": "Uzbekistan",
+   "lat": 41.0,
+   "lon": 66.0,
+   "driving": "right",
+   "wikidata": "Q265"
+  },
+  "VA": {
+   "name": "Vatican City",
+   "lat": 41.904,
+   "lon": 12.453,
+   "driving": "right",
+   "wikidata": "Q237"
+  },
+  "VC": {
+   "name": "Saint Vincent and the Grenadines",
+   "lat": 13.25,
+   "lon": -61.2,
+   "driving": "left",
+   "wikidata": "Q757"
+  },
+  "VE": {
+   "name": "Venezuela",
+   "lat": 8.0,
+   "lon": -67.0,
+   "driving": "right",
+   "wikidata": "Q717"
+  },
+  "VG": {
+   "name": "British Virgin Islands",
+   "lat": 18.445,
+   "lon": -64.54,
+   "driving": "left",
+   "wikidata": "Q25305"
+  },
+  "VI": {
+   "name": "United States Virgin Islands",
+   "lat": 18.3333,
+   "lon": -64.8333,
+   "driving": "left",
+   "wikidata": "Q11703"
+  },
+  "VN": {
+   "name": "Vietnam",
+   "lat": 16.0,
+   "lon": 108.0,
+   "driving": "right",
+   "wikidata": "Q881"
+  },
+  "VU": {
+   "name": "Vanuatu",
+   "lat": -16.6333,
+   "lon": 168.0167,
+   "driving": "right",
+   "wikidata": "Q686"
+  },
+  "WF": {
+   "name": "Wallis and Futuna",
+   "lat": -14.3018,
+   "lon": -178.1093,
+   "driving": "right",
+   "wikidata": "Q35555"
+  },
+  "WS": {
+   "name": "Samoa",
+   "lat": -13.745,
+   "lon": -172.2175,
+   "driving": "left",
+   "wikidata": "Q683"
+  },
+  "XK": {
+   "name": "Kosovo",
+   "lat": 42.55,
+   "lon": 20.8333,
+   "driving": "right",
+   "wikidata": "Q1246"
+  },
+  "YE": {
+   "name": "Yemen",
+   "lat": 15.5,
+   "lon": 48.0,
+   "driving": "right",
+   "wikidata": "Q805"
+  },
+  "YT": {
+   "name": "Mayotte",
+   "lat": -12.8431,
+   "lon": 45.1383,
+   "driving": "right",
+   "wikidata": "Q17063"
+  },
+  "ZA": {
+   "name": "South Africa",
+   "lat": -29.0,
+   "lon": 24.0,
+   "driving": "left",
+   "wikidata": "Q258"
+  },
+  "ZM": {
+   "name": "Zambia",
+   "lat": -14.0,
+   "lon": 28.0,
+   "driving": "left",
+   "wikidata": "Q953"
+  },
+  "ZW": {
+   "name": "Zimbabwe",
+   "lat": -19.0,
+   "lon": 30.0,
+   "driving": "left",
+   "wikidata": "Q954"
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "provider": "demo data",
+  "model": "hand-labelled",
+  "note": "Clue set written once from the image by hand, in the provider output schema. Stands in for model output so the case runs without keys.",
+  "output": {
+    "clues": [
+      {"kind": "text", "label": "shop banners", "value": "s.Oliver", "confidence": 0.9, "bbox": [0.10, 0.33, 0.16, 0.65], "language": "", "script": "Latn", "osm": [], "attrs": {"brand": "s.Oliver"}},
+      {"kind": "text", "label": "facade inscription", "value": "AVE GRATIA PLENA", "confidence": 0.9, "bbox": [0.45, 0.41, 0.53, 0.44], "language": "la", "script": "Latn", "osm": ["church"]},
+      {"kind": "text", "label": "banner", "value": "Hidrotehnik", "confidence": 0.6, "bbox": [0.34, 0.68, 0.38, 0.70], "language": "sl", "script": "Latn", "osm": []},
+      {"kind": "landmark", "label": "pink baroque church facade with statue on the gable", "confidence": 0.8, "bbox": [0.36, 0.05, 0.60, 0.70], "osm": ["church"]},
+      {"kind": "infrastructure", "label": "paved pedestrian street, cast-iron lamps", "confidence": 0.8, "bbox": [0.0, 0.70, 1.0, 1.0], "osm": ["pedestrian_street"]},
+      {"kind": "infrastructure", "label": "green and white flag with emblem", "confidence": 0.5, "bbox": [0.23, 0.30, 0.27, 0.48], "osm": []},
+      {"kind": "vegetation", "label": "Lombardy poplars", "confidence": 0.6, "bbox": [0.20, 0.25, 0.27, 0.70], "osm": []}
+    ],
+    "sun": {"shadows_visible": true, "sun_elevation_deg": 60, "elevation_uncertainty_deg": 12, "shadow_direction_image": "left", "evidence": "lamp post vs shadow"},
+    "weather": {"sky": "clear", "ground": "dry", "precipitation": false, "foliage": "full"},
+    "scene": "urban",
+    "candidates": [
+      {"name": "Prešernov trg, Ljubljana, Slovenia", "country_code": "SI", "lat": null, "lon": null, "confidence": 0.75, "reason": "pink Franciscan church, AVE GRATIA PLENA"},
+      {"name": "Stritarjeva ulica, Ljubljana, Slovenia", "country_code": "SI", "lat": null, "lon": null, "confidence": 0.5, "reason": "street leading to the church"}
+    ]
+  }
+}

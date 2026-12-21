@@ -1,0 +1,20 @@
+name: New source
+description: Propose a data source, generator signature or curated cue
+labels: [data]
+body:
+  - type: input
+    id: what
+    attributes: {label: Source}
+    validations: {required: true}
+  - type: input
+    id: url
+    attributes: {label: Documentation or citation URL}
+    validations: {required: true}
+  - type: input
+    id: terms
+    attributes: {label: Licence and rate limits}
+    validations: {required: true}
+  - type: textarea
+    id: use
+    attributes: {label: What it checks, description: Which clue it confirms or rules out.}
+    validations: {required: true}

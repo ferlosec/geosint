@@ -1,0 +1,19 @@
+name: Wrong location
+description: A verdict that points to the wrong place
+labels: [wrong-location]
+body:
+  - type: input
+    id: verdict
+    attributes: {label: Verdict given, placeholder: "NARROWED ±350 m | ..."}
+    validations: {required: true}
+  - type: input
+    id: truth
+    attributes: {label: Actual location, description: Coordinates or place, and how you know.}
+    validations: {required: true}
+  - type: input
+    id: image
+    attributes: {label: Public image URL, description: Only if the image is public. Do not upload private images.}
+  - type: textarea
+    id: result
+    attributes: {label: result.json, render: json}
+    validations: {required: true}

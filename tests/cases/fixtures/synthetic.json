@@ -1,0 +1,17 @@
+{
+  "provider": "demo data",
+  "model": "hand-labelled",
+  "note": "Clue set written once from the image by hand, in the provider output schema. Stands in for model output so the case runs without keys.",
+  "output": {
+    "clues": [
+      {"kind": "infrastructure", "label": "asphalt racing circuit with kerbs", "confidence": 0.7, "bbox": [0.0, 0.55, 1.0, 1.0], "osm": ["racetrack"]},
+      {"kind": "vegetation", "label": "rolling green fields and hedgerows", "confidence": 0.5, "bbox": [0.0, 0.25, 1.0, 0.55], "osm": ["meadow"]}
+    ],
+    "sun": {"shadows_visible": true, "sun_elevation_deg": 40, "elevation_uncertainty_deg": 15, "shadow_direction_image": "right"},
+    "weather": {"sky": "partly_cloudy", "ground": "dry", "precipitation": false},
+    "scene": "rural",
+    "candidates": [
+      {"name": "Goodwood Motor Circuit, England", "country_code": "GB", "lat": null, "lon": null, "confidence": 0.2, "reason": "racing circuit in rolling English countryside"}
+    ]
+  }
+}

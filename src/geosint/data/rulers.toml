@@ -1,0 +1,43 @@
+# Objects of known typical size or spacing, used as rulers for distance. Every value is an assumption,
+# shown as one in the result, with its uncertainty as a share of the value. A clue matches a ruler when
+# its label contains one of the words as a whole word. People are never rulers.
+
+[[ruler]]
+id = "door"
+words = ["door", "doorway", "front door"]
+height_m = 2.03
+sigma = 0.15
+source = "https://en.wikipedia.org/wiki/Door"
+note = "standard door leaf height"
+
+[[ruler]]
+id = "storey"
+words = ["storey", "story", "floor of the building"]
+height_m = 3.0
+sigma = 0.25
+source = "https://en.wikipedia.org/wiki/Storey"
+note = "floor-to-floor height of one storey"
+
+[[ruler]]
+id = "car"
+words = ["car", "parked car", "passenger car", "sedan", "hatchback"]
+height_m = 1.5
+sigma = 0.2
+source = "https://en.wikipedia.org/wiki/Car_classification"
+note = "height of a passenger car"
+
+[[ruler]]
+id = "street_lamp"
+words = ["street lamp", "street light", "streetlight", "lamp post", "lamppost", "street lamps", "street lights"]
+spacing_m = 35.0
+sigma = 0.4
+source = "https://en.wikipedia.org/wiki/Street_light"
+note = "spacing of street lights along a road"
+
+[[ruler]]
+id = "utility_pole"
+words = ["utility pole", "power pole", "telephone pole", "utility poles", "power poles"]
+spacing_m = 50.0
+sigma = 0.5
+source = "https://en.wikipedia.org/wiki/Utility_pole"
+note = "span between distribution poles"

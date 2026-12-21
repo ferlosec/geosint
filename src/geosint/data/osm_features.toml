@@ -1,0 +1,148 @@
+# Clue feature keys -> OpenStreetMap tag filters for Overpass.
+# Models choose keys from this list; unknown keys are ignored. Tags per https://wiki.openstreetmap.org/wiki/Map_features
+[meta]
+title = "OSM feature map"
+licence = "CC0-1.0"
+source = "https://wiki.openstreetmap.org/wiki/Map_features"
+updated = "2026-12-21"
+
+[features]
+pharmacy = ['nwr["amenity"="pharmacy"]']
+church = ['nwr["amenity"="place_of_worship"]["religion"="christian"]', 'nwr["building"~"^(church|cathedral|chapel)$"]']
+cathedral = ['nwr["building"="cathedral"]', 'nwr["amenity"="place_of_worship"]["name"~"[Cc]athedral|[Kk]atedral|[Ss]tolnica|[Dd]om\\b|[Cc]atedral"]']
+mosque = ['nwr["amenity"="place_of_worship"]["religion"="muslim"]']
+synagogue = ['nwr["amenity"="place_of_worship"]["religion"="jewish"]']
+temple = ['nwr["amenity"="place_of_worship"]["religion"~"buddhist|hindu|shinto"]']
+minaret = ['nwr["man_made"="minaret"]', 'nwr["building"="minaret"]']
+dome = ['nwr["roof:shape"="dome"]', 'nwr["building:architecture"="baroque"]["amenity"="place_of_worship"]']
+bell_tower = ['nwr["man_made"="tower"]["tower:type"="bell_tower"]', 'nwr["building"="church"]']
+clock_tower = ['nwr["man_made"="clock"]', 'nwr["amenity"="clock"]', 'nwr["tower:type"="clock"]']
+marketplace = ['nwr["amenity"="marketplace"]']
+fountain = ['nwr["amenity"="fountain"]', 'nwr["man_made"="water_well"]']
+monument = ['nwr["historic"="monument"]', 'nwr["historic"="memorial"]', 'nwr["tourism"="artwork"]']
+statue = ['nwr["historic"="memorial"]["memorial"="statue"]', 'nwr["tourism"="artwork"]["artwork_type"="statue"]']
+obelisk = ['nwr["man_made"="obelisk"]', 'nwr["memorial"="obelisk"]']
+square = ['nwr["place"="square"]', 'way["highway"="pedestrian"]["area"="yes"]']
+pedestrian_street = ['way["highway"="pedestrian"]']
+cobblestones = ['way["surface"~"sett|cobblestone|unhewn_cobblestone"]']
+tram = ['way["railway"="tram"]']
+railway = ['way["railway"="rail"]']
+station = ['nwr["railway"="station"]', 'nwr["public_transport"="station"]']
+bus_stop = ['node["highway"="bus_stop"]']
+bridge = ['way["bridge"="yes"]']
+river = ['way["waterway"="river"]', 'way["waterway"="canal"]']
+lake = ['nwr["natural"="water"]["water"="lake"]']
+coastline = ['way["natural"="coastline"]']
+beach = ['nwr["natural"="beach"]']
+harbour = ['nwr["harbour"="yes"]', 'nwr["leisure"="marina"]', 'nwr["landuse"="port"]']
+castle = ['nwr["historic"="castle"]']
+city_wall = ['way["historic"="citywalls"]', 'way["barrier"="city_wall"]']
+park = ['nwr["leisure"="park"]']
+playground = ['nwr["leisure"="playground"]']
+stadium = ['nwr["leisure"="stadium"]']
+school = ['nwr["amenity"="school"]']
+hospital = ['nwr["amenity"="hospital"]']
+police = ['nwr["amenity"="police"]']
+post_office = ['nwr["amenity"="post_office"]']
+bank = ['nwr["amenity"="bank"]']
+atm = ['node["amenity"="atm"]']
+fuel = ['nwr["amenity"="fuel"]']
+supermarket = ['nwr["shop"="supermarket"]']
+bakery = ['nwr["shop"="bakery"]']
+cafe = ['nwr["amenity"="cafe"]']
+restaurant = ['nwr["amenity"="restaurant"]']
+bar = ['nwr["amenity"~"^(bar|pub)$"]']
+hotel = ['nwr["tourism"="hotel"]']
+mobile_shop = ['nwr["shop"="mobile_phone"]']
+telecom_shop = ['nwr["shop"="mobile_phone"]', 'nwr["shop"="telecommunication"]']
+bicycle_rental = ['nwr["amenity"="bicycle_rental"]']
+parking = ['nwr["amenity"="parking"]']
+traffic_signals = ['node["highway"="traffic_signals"]']
+roundabout = ['way["junction"="roundabout"]']
+motorway = ['way["highway"="motorway"]']
+power_line = ['way["power"="line"]']
+wind_turbine = ['node["generator:source"="wind"]', 'node["power"="generator"]["generator:source"="wind"]']
+water_tower = ['nwr["man_made"="water_tower"]']
+lighthouse = ['nwr["man_made"="lighthouse"]']
+chimney = ['nwr["man_made"="chimney"]']
+mast = ['nwr["man_made"~"^(mast|communications_tower|tower)$"]']
+peak = ['node["natural"="peak"]']
+forest = ['nwr["landuse"="forest"]', 'nwr["natural"="wood"]']
+bollard = ['node["barrier"="bollard"]']
+meadow = ['nwr["landuse"~"^(meadow|grass)$"]', 'nwr["natural"="grassland"]']
+alpine_hut = ['nwr["tourism"="alpine_hut"]', 'nwr["tourism"="wilderness_hut"]']
+vineyard = ['nwr["landuse"="vineyard"]']
+farmland = ['nwr["landuse"="farmland"]']
+racetrack = ['nwr["highway"="raceway"]', 'nwr["leisure"="track"]["sport"="motor"]', 'nwr["sport"="motor"]']
+
+# How few places have the feature, 0 to 1. A match on a rare feature narrows more than a match on
+# a common one: 300 m around almost any town centre has a cafe, few have a cathedral.
+# Unlisted keys: 0.5. Sign names and brands read from the image: 1.0.
+[specificity]
+cathedral = 0.9
+castle = 0.9
+lighthouse = 0.9
+stadium = 0.9
+racetrack = 0.9
+obelisk = 0.9
+city_wall = 0.8
+synagogue = 0.8
+minaret = 0.7
+marketplace = 0.7
+clock_tower = 0.7
+water_tower = 0.7
+alpine_hut = 0.7
+wind_turbine = 0.6
+bell_tower = 0.6
+dome = 0.6
+monument = 0.6
+statue = 0.6
+mosque = 0.6
+temple = 0.6
+tram = 0.6
+station = 0.6
+harbour = 0.6
+fountain = 0.5
+peak = 0.5
+beach = 0.5
+chimney = 0.5
+vineyard = 0.5
+hospital = 0.5
+police = 0.5
+post_office = 0.5
+bicycle_rental = 0.5
+bridge = 0.4
+lake = 0.4
+coastline = 0.4
+railway = 0.4
+motorway = 0.4
+roundabout = 0.4
+mast = 0.4
+church = 0.4
+pharmacy = 0.4
+bank = 0.4
+fuel = 0.4
+supermarket = 0.4
+hotel = 0.4
+mobile_shop = 0.4
+telecom_shop = 0.4
+river = 0.25
+square = 0.2
+pedestrian_street = 0.2
+cobblestones = 0.15
+bus_stop = 0.2
+park = 0.2
+playground = 0.3
+school = 0.3
+atm = 0.3
+bakery = 0.3
+cafe = 0.3
+bar = 0.3
+power_line = 0.15
+restaurant = 0.2
+parking = 0.15
+traffic_signals = 0.15
+forest = 0.1
+bollard = 0.1
+meadow = 0.1
+farmland = 0.1

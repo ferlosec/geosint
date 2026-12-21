@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="geosint {{ r.version }}">
+<title>geosint report {{ r.input.sha256[:12] }}</title>
+<style>
+:root { --ink:#111827; --mute:#4b5563; --line:#d1d5db; --bg:#ffffff; --panel:#f6f8fa;
+  --match:#15803d; --conflict:#b91c1c; --partial:#a16207; --none:#4b5563; --accent:#0369a1; }
+* { box-sizing: border-box; }
+body { margin:0; font:15px/1.5 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+main { max-width: 1180px; margin: 0 auto; padding: 32px 24px 64px; }
+header { display:flex; justify-content:space-between; align-items:baseline; border-bottom:2px solid var(--ink); padding-bottom:8px; }
+header h1 { font: 700 26px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; margin:0; }
+header .meta { color:var(--mute); font-size:13px; text-align:right; }
+h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--mute); margin: 32px 0 8px; border-bottom:1px solid var(--line); padding-bottom:4px; }
+.answer { border:1px solid var(--line); border-radius:12px; padding:16px 24px; margin-top:24px; background:var(--panel); }
+.answer .t { font-size:26px; font-weight:700; line-height:1.2; }
+.answer .chips { margin:8px 0; display:flex; gap:12px; align-items:center; font-family:ui-monospace, Menlo, Consolas, monospace; }
+.lvl { border:1px solid currentColor; border-radius:999px; padding:0 10px; font: 600 13px/22px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+.lvl.match { color:var(--match); } .lvl.partial { color:var(--partial); }
+.small, .note { color:var(--mute); font-size:13px; }
+.tiles { display:grid; grid-template-columns: repeat(3, 1fr); gap:8px; margin-top:16px; }
+.tile { border:1px solid var(--line); border-radius:10px; padding:8px 12px; }
+.tile .k { font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--mute); }
+.tile .w { font-weight:700; }
+.match { color:var(--match); } .conflict { color:var(--conflict); } .partial { color:var(--partial); } .none { color:var(--none); }
+.media { display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+.media figure { margin:0; } .media img, .media svg { width:100%; border:1px solid var(--line); display:block; }
+figcaption { color:var(--mute); font-size:13px; margin-top:4px; }
+table { width:100%; border-collapse: collapse; font-size:13px; }
+th { text-align:left; font-weight:600; color:var(--mute); border-bottom:1px solid var(--ink); padding:6px; }
+td { border-bottom:1px solid var(--line); padding:6px; vertical-align: top; }
+td.num, th.num { text-align:right; font-variant-numeric: tabular-nums; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:13px; }
+.oc { font: 700 13px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space:nowrap; }
+.r { font: 700 13px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space:nowrap; }
+.r.MATCH { color:var(--match); } .r.CONFLICT { color:var(--conflict); } .r.DETECTED { color:var(--partial); }
+.r.INFO, .r.SKIP, .r.NOTFOUND, .r.CANTCHECK, .r.NONE { color:var(--none); }
+.ctag { font: 700 13px ui-monospace, Menlo, Consolas, monospace; white-space:nowrap; }
+.ctag i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:4px; vertical-align:middle; }
+.links a { margin-right:12px; color:var(--accent); }
+.chip { display:inline-block; padding:0 8px; margin:1px; border:1px solid var(--line); border-radius:10px; font-size:13px; }
+.kv { display:grid; grid-template-columns: 200px 1fr; gap:4px 12px; font-size:13px; }
+.kv div:nth-child(odd) { color:var(--mute); }
+.mx td.cell { width:40px; text-align:center; } .mx td.cell i { display:inline-block; width:14px; height:14px; border-radius:3px; }
+.gs-chart { width:100%; max-width:820px; border:1px solid var(--line); border-radius:8px; }
+.gs-chart .grid { stroke:var(--line); } .gs-chart .ax { fill:var(--mute); font:13px ui-monospace, monospace; }
+.gs-chart .terrain { fill:none; stroke:#6b7280; stroke-width:2; } .gs-chart .photo { fill:none; stroke:var(--accent); stroke-width:2.5; }
+footer { margin-top:40px; color:var(--mute); font-size:13px; border-top:1px solid var(--line); padding-top:12px; }
+@media (max-width: 800px) { .media, .tiles { grid-template-columns: 1fr; } .kv { grid-template-columns: 1fr; } }
+@media print { main { max-width:none; padding:0; } .media img { max-height: 380px; object-fit: contain; } h2 { break-after: avoid; } table, figure { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>geosint</h1>
+  <div class="meta">{{ r.input.name }} &middot; geosint {{ r.version }} &middot; {{ r.generated_at }}<br>
+  <span class="mono">sha256 {{ r.input.sha256 }}</span></div>
+</header>
+
+<section class="answer">
+  <div class="t">{{ a.title }}</div>
+  {% if a.located %}
+  <div class="chips"><span class="lvl {{ level_tone }}">{{ a.level_label }}</span>{% if a.radius %}<span>{{ a.radius }}</span>{% endif %}{% if a.confidence is not none %}<span>{{ a.confidence }}%</span>{% endif %}</div>
+  {% endif %}
+  <div>{{ a.how }}</div>
+  {% if a.counts %}<div class="small">{{ a.counts }}</div>{% endif %}
+  {% if r.claim %}<div class="small" style="margin-top:8px"><span class="oc {{ claim_tone }}">{{ label(r.claim.verdict) }}</span> &middot; claimed: {{ r.claim.place }}{% if r.claim.date %} {{ r.claim.date }}{% endif %}{% for why in r.claim.reasons[:3] %}<br>{{ why }}{% endfor %}</div>{% endif %}
+</section>
+
+{% if r.summary.sentences %}
+<h2>Summary</h2>
+<p>{{ summary_html|safe }}</p>
+{% endif %}
+
+{% if c1 %}
+<h2>Location</h2>
+<p><span class="mono">{{ "%.6f"|format(c1.lat) }}, {{ "%.6f"|format(c1.lon) }}</span>
+<span class="links" style="margin-left:12px">{% for label, key in links %}{% if c1.links.get(key) %}<a href="{{ c1.links[key] }}">{{ label }}</a>{% endif %}{% endfor %}</span></p>
+{% endif %}
+
+<section class="tiles">
+{% for key, title, word, tone, line, full in tiles %}
+  <div class="tile"><div class="k">{{ title }}</div><div class="w {{ tone }}">{{ word }}</div><div class="small">{{ line }}</div></div>
+{% endfor %}
+</section>
+
+<h2>Photo and map</h2>
+<section class="media">
+  <figure><img src="{{ image_uri }}" alt="The photo, faces hidden, with clue boxes">
+    <figcaption>{{ photo_caption }}. Green: matched. Red: conflict. Grey: not found or can't check.</figcaption></figure>
+  <figure>{% if map_uri %}<img src="{{ map_uri }}" alt="Map of the answer and the possible places">
+    <figcaption>Pin and radius of the answer; other possible places numbered. Map data © OpenStreetMap contributors.</figcaption>
+    {% else %}<div class="note">No map: no possible place, or map tiles are not available offline.</div>{% endif %}</figure>
+</section>
+
+{% if found or n_cant %}
+<h2>How it was found</h2>
+<table>
+<tr><th>Clue</th><th>Seen</th><th>What it matched, and how far</th><th>Outcome</th></tr>
+{% for x in found %}
+<tr><td><span class="ctag"><i style="background:{{ hex.get(x.result, '#9ca3af') }}"></i>{{ x.id }}</span></td><td>{{ x.what }}</td><td>{{ x.matched }}</td><td><span class="oc {{ tone_of.get(x.result, 'none') }}">{{ x.result }}</span></td></tr>
+{% endfor %}
+</table>
+{% if n_cant %}<p class="note">Can't check: {{ n_cant }} ({{ why_cant }})</p>{% endif %}
+{% endif %}
+
+{% if others %}
+<h2>Other possible places</h2>
+<table>
+<tr><th>#</th><th>Place</th><th class="num">Coordinates</th><th class="num">Fit</th><th class="num">Radius</th><th>Suggested by</th></tr>
+{% for i, c in others %}
+<tr><td>{{ i }}</td><td>{{ c.name }}</td><td class="num mono">{{ "%.4f"|format(c.lat) }}, {{ "%.4f"|format(c.lon) }}</td><td class="num">{{ (c.score * 100)|round|int }}%</td><td class="num">{{ fmt_radius(c.radius_m) }}</td><td>{{ suggested(c) }}</td></tr>
+{% endfor %}
+</table>
+{% endif %}
+
+{% if heat %}
+<h2>Possible area</h2>
+<p>{% for x in heat.shares %}#{{ x.rank }} {{ x.name }}: <b>{{ x.pct }}%</b> inside its radius{% if not loop.last %} &middot; {% endif %}{% endfor %}</p>
+<p class="note">Share of the probability surface from the merged model answers and GeoCLIP, weighted by the checks.</p>
+{% endif %}
+
+{% for cm in comparisons %}
+{% if loop.first %}<h2>Photo match</h2>{% endif %}
+<p>#{{ cm.rank }} {{ cm.title }} &middot; {{ cm.source }}{% if cm.distance_m is not none %} &middot; {{ cm.distance_m }} m from the pin{% endif %}{% if cm.inliers %} &middot; {{ cm.inliers }} matching points{% endif %}{% if cm.url %} &middot; <a href="{{ cm.url }}">open</a>{% endif %}</p>
+{% endfor %}
+
+{% if skyline %}
+<h2>Skyline</h2>
+<figure style="margin:0">{{ skyline_svg|safe }}<figcaption>The photo's ridge line (blue) against the terrain horizon (grey) at {{ "%.0f"|format(skyline.heading) }}°, correlation {{ "%.2f"|format(skyline.r) }}: <span class="oc {{ tone_of.get(skyline.result, 'none') }}">{{ skyline.result }}</span></figcaption></figure>
+{% endif %}
+
+{% if sun_svg %}
+<h2>Sun and shadows</h2>
+<section class="media"><figure>{{ sun_svg|safe }}<figcaption>Sun path on {{ r.time.date }}. Amber: the elevation band from the shadows. Red: the sun at the capture time.</figcaption></figure>
+<div>{% if r.time.window_local %}<p>Time that fits: <b>{{ r.time.window_local }}</b> on {{ r.time.date }}</p>{% endif %}{% if r.time.check %}<p class="small">{{ r.time.check }}</p>{% endif %}</div></section>
+{% endif %}
+
+{% if weather %}
+<h2>Weather</h2>
+<table><tr><th>#</th><th>The photo shows</th><th>The record says</th><th>Outcome</th></tr>
+{% for w in weather %}<tr><td>{{ w.rank }}</td><td>{{ w.photo }}</td><td>{{ w.record }}</td><td><span class="oc {{ tone_of.get(w.result, 'none') }}">{{ w.result }}</span></td></tr>{% endfor %}
+</table>
+{% endif %}
+
+{% if agreement %}
+<h2>Source agreement</h2>
+<table class="mx"><tr><th>Place</th>{% for c in agreement.cols %}<th>{{ c.label }}</th>{% endfor %}</tr>
+{% for p in agreement.places %}<tr><th>#{{ p.rank }} {{ p.name }} <span class="mono">{{ p.fit }}%</span></th>
+{% for c in agreement.cols %}{% set cell = agreement.cells.get(p.rank|string ~ "|" ~ c.key) %}<td class="cell" title="{{ cell.text if cell else 'no data' }}">{% if cell %}<i style="background:{{ hex.get(cell.result, '#9ca3af') }}"></i>{% endif %}</td>{% endfor %}</tr>{% endfor %}
+</table>
+{% endif %}
+
+{% if r.authenticity.checks %}
+<h2>File check: {{ label(r.authenticity.verdict) }}</h2>
+<p class="small">{{ means(r.authenticity.verdict) }}{% if r.authenticity.generator %} Made by {{ r.authenticity.generator }}.{% endif %}{% if r.authenticity.camera %} Camera: {{ r.authenticity.camera }}.{% endif %}</p>
+<table>
+<tr><th>Found</th><th>Detector</th><th>Source</th><th>Detail</th></tr>
+{% for e in r.authenticity.checks %}<tr><td><span class="r {{ e.result|cls }}">{{ {"DETECTED": "FOUND", "SKIP": "SKIPPED", "INFO": "READ"}.get(e.result, e.result) }}</span></td><td>{{ e.clue }}</td><td class="mono">{{ e.source }}</td><td>{{ e.check }}</td></tr>{% endfor %}
+</table>
+{% endif %}
+
+<h2>All checks</h2>
+<table>
+<tr><th>Clue</th><th>Source</th><th>Check</th><th>Result</th><th>Cand.</th></tr>
+{% for e in evidence %}
+<tr><td>{{ e.clue }}</td><td class="mono">{{ e.source }}{% if e.cached %} (cached){% endif %}</td><td>{{ e.check }}</td><td><span class="r {{ e.result|cls }}">{{ e.result }}</span></td><td class="mono">{{ e.candidates|join(" ") }}</td></tr>
+{% endfor %}
+</table>
+<p class="note">Every check that ran, at every possible place. Model output is a hypothesis until a data check matches.</p>
+
+{% if r.clues %}
+<h2>Clues</h2>
+<table>
+<tr><th>ID</th><th>Kind</th><th>Clue</th><th class="num">Conf.</th><th>Map features</th><th>Providers</th></tr>
+{% for c in r.clues %}
+<tr><td class="mono">C{{ loop.index }}</td><td>{{ c.kind }}</td><td>{% if c.value %}"{{ c.value }}" {% endif %}{{ c.label }}{% if c.language %} <span class="chip">{{ c.language }}</span>{% endif %}{% if c.script %} <span class="chip">{{ c.script }}</span>{% endif %}</td>
+<td class="num">{{ "%.2f"|format(c.confidence) }}</td><td class="mono">{{ c.osm|join(", ") }}</td><td>{{ c.providers|join(" ") }}</td></tr>
+{% endfor %}
+</table>
+{% endif %}
+
+{% if r.country_scores %}
+<h2>Knowledge base</h2>
+<p>{% for cc, v in r.country_scores.items() %}<span class="chip">{{ cc }} {{ "%.2f"|format(v) }}</span>{% endfor %}</p>
+{% endif %}
+
+<h2>File</h2>
+<div class="kv">
+  <div>SHA-256</div><div class="mono">{{ r.input.sha256 }}</div>
+  <div>Size</div><div>{{ r.input.size }} bytes, {{ r.input.width }}×{{ r.input.height }}</div>
+  <div>pHash / dHash</div><div class="mono">{{ r.input.phash }} / {{ r.input.dhash }}</div>
+  {% if r.input.source_url %}<div>Source URL</div><div class="mono">{{ r.input.source_url }}</div><div>Fetched</div><div>{{ r.input.fetched_at }}</div>{% endif %}
+  {% for k, v in r.metadata.items() %}<div>{{ k }}</div><div>{{ v }}</div>{% endfor %}
+  {% if r.context %}<div>Analyst context</div><div>{{ r.context }}</div>{% endif %}
+  {% if r.guess %}<div>Analyst guess</div><div>{{ r.guess }} <span class="note">(biases search, never counted as evidence)</span></div>{% endif %}
+  <div>Providers</div><div>{{ r.providers|join(", ") or "none" }}</div>
+</div>
+
+<h2>References</h2>
+<p class="links">Reverse image search: {% for name, url in r.search_links.items() %}<a href="{{ url }}">{{ name }}</a>{% endfor %}</p>
+{% if r.references %}<table><tr><th class="num">Distance</th><th>Geotagged Wikimedia Commons photo</th></tr>
+{% for ph in r.references %}<tr><td class="num">{{ "%.0f"|format(ph.distance_m) }} m</td><td><a href="{{ ph.page }}">{{ ph.title }}</a></td></tr>{% endfor %}</table>{% endif %}
+
+{% if r.notes %}
+<h2>Notes</h2>
+<ul>{% for n in r.notes %}<li>{{ n }}</li>{% endfor %}</ul>
+{% endif %}
+{% if r.log %}
+<h2>Technical log</h2>
+<ul class="mono">{% for n in r.log %}<li>{{ n }}</li>{% endfor %}</ul>
+{% endif %}
+
+<h2>Requests</h2>
+<table class="mono">
+<tr><th>Time</th><th>Engine</th><th>Request</th><th>Status</th></tr>
+{% for q in r.requests %}<tr><td>{{ q.time }}</td><td>{{ q.engine }}</td><td>{{ q.method }} {{ q.url|truncate(110) }}</td><td>{{ q.status }}{% if q.cached %} cached{% endif %}</td></tr>{% endfor %}
+</table>
+
+<footer>
+Method, weights and verdict rules: https://github.com/ferlosec/geosint/blob/main/docs/method.md<br>
+Map data and geocoding © OpenStreetMap contributors, ODbL. Weather: Open-Meteo, CC BY 4.0. Country data: Wikidata (CC0), Unicode CLDR, libaddressinput (CC BY 4.0), libphonenumber.
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,1235 @@
+{
+ "meta": {
+  "source": "libphonenumber metadata via phonenumbers 9.0.45",
+  "url": "https://github.com/google/libphonenumber",
+  "licence": "Apache-2.0",
+  "updated": "2026-12-21"
+ },
+ "regions": {
+  "AC": {
+   "calling_code": 247,
+   "national_prefix": "",
+   "example": "62889"
+  },
+  "AD": {
+   "calling_code": 376,
+   "national_prefix": "",
+   "example": "712 345"
+  },
+  "AE": {
+   "calling_code": 971,
+   "national_prefix": "0",
+   "example": "02 234 5678"
+  },
+  "AF": {
+   "calling_code": 93,
+   "national_prefix": "0",
+   "example": "023 456 7890"
+  },
+  "AG": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(268) 460-1234"
+  },
+  "AI": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(264) 461-2345"
+  },
+  "AL": {
+   "calling_code": 355,
+   "national_prefix": "0",
+   "example": "022 345 678"
+  },
+  "AM": {
+   "calling_code": 374,
+   "national_prefix": "0",
+   "example": "(010) 123456"
+  },
+  "AO": {
+   "calling_code": 244,
+   "national_prefix": "",
+   "example": "222 123 456"
+  },
+  "AR": {
+   "calling_code": 54,
+   "national_prefix": "0",
+   "example": "011 2345-6789"
+  },
+  "AS": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(684) 622-1234"
+  },
+  "AT": {
+   "calling_code": 43,
+   "national_prefix": "0",
+   "example": "01 234567890"
+  },
+  "AU": {
+   "calling_code": 61,
+   "national_prefix": "0",
+   "example": "(02) 1234 5678"
+  },
+  "AW": {
+   "calling_code": 297,
+   "national_prefix": "",
+   "example": "521 2345"
+  },
+  "AX": {
+   "calling_code": 358,
+   "national_prefix": "0",
+   "example": "018 1234567"
+  },
+  "AZ": {
+   "calling_code": 994,
+   "national_prefix": "0",
+   "example": "(012) 312 34 56"
+  },
+  "BA": {
+   "calling_code": 387,
+   "national_prefix": "0",
+   "example": "030 212-345"
+  },
+  "BB": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(246) 412-3456"
+  },
+  "BD": {
+   "calling_code": 880,
+   "national_prefix": "0",
+   "example": "02-7111234"
+  },
+  "BE": {
+   "calling_code": 32,
+   "national_prefix": "0",
+   "example": "012 34 56 78"
+  },
+  "BF": {
+   "calling_code": 226,
+   "national_prefix": "",
+   "example": "20 49 12 34"
+  },
+  "BG": {
+   "calling_code": 359,
+   "national_prefix": "0",
+   "example": "02 123 456"
+  },
+  "BH": {
+   "calling_code": 973,
+   "national_prefix": "",
+   "example": "1700 1234"
+  },
+  "BI": {
+   "calling_code": 257,
+   "national_prefix": "",
+   "example": "22 20 12 34"
+  },
+  "BJ": {
+   "calling_code": 229,
+   "national_prefix": "",
+   "example": "01 20 21 12 34"
+  },
+  "BL": {
+   "calling_code": 590,
+   "national_prefix": "0",
+   "example": "0590 27 12 34"
+  },
+  "BM": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(441) 412-3456"
+  },
+  "BN": {
+   "calling_code": 673,
+   "national_prefix": "",
+   "example": "234 5678"
+  },
+  "BO": {
+   "calling_code": 591,
+   "national_prefix": "0",
+   "example": "2 2123456"
+  },
+  "BQ": {
+   "calling_code": 599,
+   "national_prefix": "",
+   "example": "715 1234"
+  },
+  "BR": {
+   "calling_code": 55,
+   "national_prefix": "0",
+   "example": "(11) 2345-6789"
+  },
+  "BS": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(242) 345-6789"
+  },
+  "BT": {
+   "calling_code": 975,
+   "national_prefix": "",
+   "example": "2 345 678"
+  },
+  "BW": {
+   "calling_code": 267,
+   "national_prefix": "",
+   "example": "240 1234"
+  },
+  "BY": {
+   "calling_code": 375,
+   "national_prefix": "8",
+   "example": "8 0152 45-09-11"
+  },
+  "BZ": {
+   "calling_code": 501,
+   "national_prefix": "",
+   "example": "222-1234"
+  },
+  "CA": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(506) 234-5678"
+  },
+  "CC": {
+   "calling_code": 61,
+   "national_prefix": "0",
+   "example": "(08) 9162 1234"
+  },
+  "CD": {
+   "calling_code": 243,
+   "national_prefix": "0",
+   "example": "012 34567"
+  },
+  "CF": {
+   "calling_code": 236,
+   "national_prefix": "",
+   "example": "21 61 23 45"
+  },
+  "CG": {
+   "calling_code": 242,
+   "national_prefix": "",
+   "example": "22 212 3456"
+  },
+  "CH": {
+   "calling_code": 41,
+   "national_prefix": "0",
+   "example": "021 234 56 78"
+  },
+  "CI": {
+   "calling_code": 225,
+   "national_prefix": "",
+   "example": "21 23 4 56789"
+  },
+  "CK": {
+   "calling_code": 682,
+   "national_prefix": "",
+   "example": "21 234"
+  },
+  "CL": {
+   "calling_code": 56,
+   "national_prefix": "",
+   "example": "600 123 456"
+  },
+  "CM": {
+   "calling_code": 237,
+   "national_prefix": "",
+   "example": "2 22 12 34 56"
+  },
+  "CN": {
+   "calling_code": 86,
+   "national_prefix": "0",
+   "example": "010 1234 5678"
+  },
+  "CO": {
+   "calling_code": 57,
+   "national_prefix": "0",
+   "example": "(601) 2345678"
+  },
+  "CR": {
+   "calling_code": 506,
+   "national_prefix": "",
+   "example": "2212 3456"
+  },
+  "CU": {
+   "calling_code": 53,
+   "national_prefix": "0",
+   "example": "(07) 1234567"
+  },
+  "CV": {
+   "calling_code": 238,
+   "national_prefix": "",
+   "example": "221 12 34"
+  },
+  "CW": {
+   "calling_code": 599,
+   "national_prefix": "",
+   "example": "9 435 1234"
+  },
+  "CX": {
+   "calling_code": 61,
+   "national_prefix": "0",
+   "example": "(08) 9164 1234"
+  },
+  "CY": {
+   "calling_code": 357,
+   "national_prefix": "",
+   "example": "22 345678"
+  },
+  "CZ": {
+   "calling_code": 420,
+   "national_prefix": "",
+   "example": "212 345 678"
+  },
+  "DE": {
+   "calling_code": 49,
+   "national_prefix": "0",
+   "example": "030 123456"
+  },
+  "DJ": {
+   "calling_code": 253,
+   "national_prefix": "",
+   "example": "21 36 00 03"
+  },
+  "DK": {
+   "calling_code": 45,
+   "national_prefix": "",
+   "example": "32 12 34 56"
+  },
+  "DM": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(767) 420-1234"
+  },
+  "DO": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(809) 234-5678"
+  },
+  "DZ": {
+   "calling_code": 213,
+   "national_prefix": "0",
+   "example": "012 34 56 78"
+  },
+  "EC": {
+   "calling_code": 593,
+   "national_prefix": "0",
+   "example": "(02) 212-3456"
+  },
+  "EE": {
+   "calling_code": 372,
+   "national_prefix": "",
+   "example": "321 2345"
+  },
+  "EG": {
+   "calling_code": 20,
+   "national_prefix": "0",
+   "example": "02 34567890"
+  },
+  "EH": {
+   "calling_code": 212,
+   "national_prefix": "0",
+   "example": "05 28 81 23 45"
+  },
+  "ER": {
+   "calling_code": 291,
+   "national_prefix": "0",
+   "example": "08 370 362"
+  },
+  "ES": {
+   "calling_code": 34,
+   "national_prefix": "",
+   "example": "810 12 34 56"
+  },
+  "ET": {
+   "calling_code": 251,
+   "national_prefix": "0",
+   "example": "011 111 2345"
+  },
+  "FI": {
+   "calling_code": 358,
+   "national_prefix": "0",
+   "example": "013 1234567"
+  },
+  "FJ": {
+   "calling_code": 679,
+   "national_prefix": "",
+   "example": "321 2345"
+  },
+  "FK": {
+   "calling_code": 500,
+   "national_prefix": "",
+   "example": "31234"
+  },
+  "FM": {
+   "calling_code": 691,
+   "national_prefix": "",
+   "example": "320 1234"
+  },
+  "FO": {
+   "calling_code": 298,
+   "national_prefix": "",
+   "example": "20 12 34"
+  },
+  "FR": {
+   "calling_code": 33,
+   "national_prefix": "0",
+   "example": "01 23 45 67 89"
+  },
+  "GA": {
+   "calling_code": 241,
+   "national_prefix": "",
+   "example": "01 44 12 34"
+  },
+  "GB": {
+   "calling_code": 44,
+   "national_prefix": "0",
+   "example": "0121 234 5678"
+  },
+  "GD": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(473) 269-1234"
+  },
+  "GE": {
+   "calling_code": 995,
+   "national_prefix": "0",
+   "example": "032 212 34 56"
+  },
+  "GF": {
+   "calling_code": 594,
+   "national_prefix": "0",
+   "example": "0594 10 12 34"
+  },
+  "GG": {
+   "calling_code": 44,
+   "national_prefix": "0",
+   "example": "01481 256789"
+  },
+  "GH": {
+   "calling_code": 233,
+   "national_prefix": "0",
+   "example": "030 234 5678"
+  },
+  "GI": {
+   "calling_code": 350,
+   "national_prefix": "",
+   "example": "200 12345"
+  },
+  "GL": {
+   "calling_code": 299,
+   "national_prefix": "",
+   "example": "32 10 00"
+  },
+  "GM": {
+   "calling_code": 220,
+   "national_prefix": "",
+   "example": "566 1234"
+  },
+  "GN": {
+   "calling_code": 224,
+   "national_prefix": "",
+   "example": "30 24 12 34"
+  },
+  "GP": {
+   "calling_code": 590,
+   "national_prefix": "0",
+   "example": "0590 20 12 34"
+  },
+  "GQ": {
+   "calling_code": 240,
+   "national_prefix": "",
+   "example": "333 091 234"
+  },
+  "GR": {
+   "calling_code": 30,
+   "national_prefix": "",
+   "example": "21 2345 6789"
+  },
+  "GT": {
+   "calling_code": 502,
+   "national_prefix": "",
+   "example": "2245 6789"
+  },
+  "GU": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(671) 300-1234"
+  },
+  "GW": {
+   "calling_code": 245,
+   "national_prefix": "",
+   "example": "443 201 234"
+  },
+  "GY": {
+   "calling_code": 592,
+   "national_prefix": "",
+   "example": "220 1234"
+  },
+  "HK": {
+   "calling_code": 852,
+   "national_prefix": "",
+   "example": "2123 4567"
+  },
+  "HN": {
+   "calling_code": 504,
+   "national_prefix": "",
+   "example": "2212-3456"
+  },
+  "HR": {
+   "calling_code": 385,
+   "national_prefix": "0",
+   "example": "01 2345 678"
+  },
+  "HT": {
+   "calling_code": 509,
+   "national_prefix": "",
+   "example": "22 45 3300"
+  },
+  "HU": {
+   "calling_code": 36,
+   "national_prefix": "06",
+   "example": "(06 1) 234 5678"
+  },
+  "ID": {
+   "calling_code": 62,
+   "national_prefix": "0",
+   "example": "(021) 8350123"
+  },
+  "IE": {
+   "calling_code": 353,
+   "national_prefix": "0",
+   "example": "(022) 12345"
+  },
+  "IL": {
+   "calling_code": 972,
+   "national_prefix": "0",
+   "example": "02-123-4567"
+  },
+  "IM": {
+   "calling_code": 44,
+   "national_prefix": "0",
+   "example": "01624 756789"
+  },
+  "IN": {
+   "calling_code": 91,
+   "national_prefix": "0",
+   "example": "074104 10123"
+  },
+  "IO": {
+   "calling_code": 246,
+   "national_prefix": "",
+   "example": "370 9100"
+  },
+  "IQ": {
+   "calling_code": 964,
+   "national_prefix": "0",
+   "example": "01 234 5678"
+  },
+  "IR": {
+   "calling_code": 98,
+   "national_prefix": "0",
+   "example": "021 2345 6789"
+  },
+  "IS": {
+   "calling_code": 354,
+   "national_prefix": "",
+   "example": "410 1234"
+  },
+  "IT": {
+   "calling_code": 39,
+   "national_prefix": "",
+   "example": "02 1234 5678"
+  },
+  "JE": {
+   "calling_code": 44,
+   "national_prefix": "0",
+   "example": "01534 456789"
+  },
+  "JM": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(876) 523-0123"
+  },
+  "JO": {
+   "calling_code": 962,
+   "national_prefix": "0",
+   "example": "(06) 200 1234"
+  },
+  "JP": {
+   "calling_code": 81,
+   "national_prefix": "0",
+   "example": "03-1234-5678"
+  },
+  "KE": {
+   "calling_code": 254,
+   "national_prefix": "0",
+   "example": "020 2012345"
+  },
+  "KG": {
+   "calling_code": 996,
+   "national_prefix": "0",
+   "example": "0312 123 456"
+  },
+  "KH": {
+   "calling_code": 855,
+   "national_prefix": "0",
+   "example": "023 756 789"
+  },
+  "KI": {
+   "calling_code": 686,
+   "national_prefix": "0",
+   "example": "31234"
+  },
+  "KM": {
+   "calling_code": 269,
+   "national_prefix": "",
+   "example": "771 23 45"
+  },
+  "KN": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(869) 236-1234"
+  },
+  "KP": {
+   "calling_code": 850,
+   "national_prefix": "0",
+   "example": "02 123 4567"
+  },
+  "KR": {
+   "calling_code": 82,
+   "national_prefix": "0",
+   "example": "02-212-3456"
+  },
+  "KW": {
+   "calling_code": 965,
+   "national_prefix": "",
+   "example": "2234 5678"
+  },
+  "KY": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(345) 222-1234"
+  },
+  "KZ": {
+   "calling_code": 7,
+   "national_prefix": "8",
+   "example": "8 (71234) 5 67 89"
+  },
+  "LA": {
+   "calling_code": 856,
+   "national_prefix": "0",
+   "example": "021 212 862"
+  },
+  "LB": {
+   "calling_code": 961,
+   "national_prefix": "0",
+   "example": "01 123 456"
+  },
+  "LC": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(758) 430-5678"
+  },
+  "LI": {
+   "calling_code": 423,
+   "national_prefix": "0",
+   "example": "234 56 78"
+  },
+  "LK": {
+   "calling_code": 94,
+   "national_prefix": "0",
+   "example": "0112 345 678"
+  },
+  "LR": {
+   "calling_code": 231,
+   "national_prefix": "0",
+   "example": "021 234 567"
+  },
+  "LS": {
+   "calling_code": 266,
+   "national_prefix": "",
+   "example": "2212 3456"
+  },
+  "LT": {
+   "calling_code": 370,
+   "national_prefix": "0",
+   "example": "(0-312) 34567"
+  },
+  "LU": {
+   "calling_code": 352,
+   "national_prefix": "",
+   "example": "27 12 34 56"
+  },
+  "LV": {
+   "calling_code": 371,
+   "national_prefix": "",
+   "example": "63 123 456"
+  },
+  "LY": {
+   "calling_code": 218,
+   "national_prefix": "0",
+   "example": "021-2345678"
+  },
+  "MA": {
+   "calling_code": 212,
+   "national_prefix": "0",
+   "example": "05 20 12 34 56"
+  },
+  "MC": {
+   "calling_code": 377,
+   "national_prefix": "0",
+   "example": "99 12 34 56"
+  },
+  "MD": {
+   "calling_code": 373,
+   "national_prefix": "0",
+   "example": "022 212 345"
+  },
+  "ME": {
+   "calling_code": 382,
+   "national_prefix": "0",
+   "example": "030 234 567"
+  },
+  "MF": {
+   "calling_code": 590,
+   "national_prefix": "0",
+   "example": "0590 27 12 34"
+  },
+  "MG": {
+   "calling_code": 261,
+   "national_prefix": "0",
+   "example": "020 21 234 56"
+  },
+  "MH": {
+   "calling_code": 692,
+   "national_prefix": "1",
+   "example": "247-1234"
+  },
+  "MK": {
+   "calling_code": 389,
+   "national_prefix": "0",
+   "example": "02 201 2345"
+  },
+  "ML": {
+   "calling_code": 223,
+   "national_prefix": "",
+   "example": "20 21 23 45"
+  },
+  "MM": {
+   "calling_code": 95,
+   "national_prefix": "0",
+   "example": "01 234 567"
+  },
+  "MN": {
+   "calling_code": 976,
+   "national_prefix": "0",
+   "example": "5312 3456"
+  },
+  "MO": {
+   "calling_code": 853,
+   "national_prefix": "",
+   "example": "2821 2345"
+  },
+  "MP": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(670) 234-5678"
+  },
+  "MQ": {
+   "calling_code": 596,
+   "national_prefix": "0",
+   "example": "0596 30 12 34"
+  },
+  "MR": {
+   "calling_code": 222,
+   "national_prefix": "",
+   "example": "35 12 34 56"
+  },
+  "MS": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(664) 491-2345"
+  },
+  "MT": {
+   "calling_code": 356,
+   "national_prefix": "",
+   "example": "2100 1234"
+  },
+  "MU": {
+   "calling_code": 230,
+   "national_prefix": "",
+   "example": "5448 0123"
+  },
+  "MV": {
+   "calling_code": 960,
+   "national_prefix": "",
+   "example": "670-1234"
+  },
+  "MW": {
+   "calling_code": 265,
+   "national_prefix": "0",
+   "example": "01 234 567"
+  },
+  "MX": {
+   "calling_code": 52,
+   "national_prefix": "",
+   "example": "200 123 4567"
+  },
+  "MY": {
+   "calling_code": 60,
+   "national_prefix": "0",
+   "example": "03-2385 6789"
+  },
+  "MZ": {
+   "calling_code": 258,
+   "national_prefix": "",
+   "example": "21 123 456"
+  },
+  "NA": {
+   "calling_code": 264,
+   "national_prefix": "0",
+   "example": "061 221 234"
+  },
+  "NC": {
+   "calling_code": 687,
+   "national_prefix": "",
+   "example": "20.12.34"
+  },
+  "NE": {
+   "calling_code": 227,
+   "national_prefix": "",
+   "example": "20 20 12 34"
+  },
+  "NF": {
+   "calling_code": 672,
+   "national_prefix": "",
+   "example": "10 6609"
+  },
+  "NG": {
+   "calling_code": 234,
+   "national_prefix": "0",
+   "example": "02033 12 3456"
+  },
+  "NI": {
+   "calling_code": 505,
+   "national_prefix": "",
+   "example": "2123 4567"
+  },
+  "NL": {
+   "calling_code": 31,
+   "national_prefix": "0",
+   "example": "010 123 4567"
+  },
+  "NO": {
+   "calling_code": 47,
+   "national_prefix": "",
+   "example": "21 23 45 67"
+  },
+  "NP": {
+   "calling_code": 977,
+   "national_prefix": "0",
+   "example": "01-4567890"
+  },
+  "NR": {
+   "calling_code": 674,
+   "national_prefix": "",
+   "example": "444 1234"
+  },
+  "NU": {
+   "calling_code": 683,
+   "national_prefix": "",
+   "example": "7012"
+  },
+  "NZ": {
+   "calling_code": 64,
+   "national_prefix": "0",
+   "example": "03 234 5678"
+  },
+  "OM": {
+   "calling_code": 968,
+   "national_prefix": "",
+   "example": "23 123456"
+  },
+  "PA": {
+   "calling_code": 507,
+   "national_prefix": "",
+   "example": "200-1234"
+  },
+  "PE": {
+   "calling_code": 51,
+   "national_prefix": "0",
+   "example": "(01) 1234567"
+  },
+  "PF": {
+   "calling_code": 689,
+   "national_prefix": "",
+   "example": "40 41 23 45"
+  },
+  "PG": {
+   "calling_code": 675,
+   "national_prefix": "",
+   "example": "312 3456"
+  },
+  "PH": {
+   "calling_code": 63,
+   "national_prefix": "0",
+   "example": "(02) 3234 5678"
+  },
+  "PK": {
+   "calling_code": 92,
+   "national_prefix": "0",
+   "example": "(021) 23456789"
+  },
+  "PL": {
+   "calling_code": 48,
+   "national_prefix": "",
+   "example": "12 345 67 89"
+  },
+  "PM": {
+   "calling_code": 508,
+   "national_prefix": "0",
+   "example": "043 01 23"
+  },
+  "PR": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(787) 234-5678"
+  },
+  "PS": {
+   "calling_code": 970,
+   "national_prefix": "0",
+   "example": "02 223 4567"
+  },
+  "PT": {
+   "calling_code": 351,
+   "national_prefix": "",
+   "example": "21 234 5678"
+  },
+  "PW": {
+   "calling_code": 680,
+   "national_prefix": "",
+   "example": "277 1234"
+  },
+  "PY": {
+   "calling_code": 595,
+   "national_prefix": "0",
+   "example": "(021) 234 5678"
+  },
+  "QA": {
+   "calling_code": 974,
+   "national_prefix": "",
+   "example": "4412 3456"
+  },
+  "RE": {
+   "calling_code": 262,
+   "national_prefix": "0",
+   "example": "0262 16 12 34"
+  },
+  "RO": {
+   "calling_code": 40,
+   "national_prefix": "0",
+   "example": "021 123 4567"
+  },
+  "RS": {
+   "calling_code": 381,
+   "national_prefix": "0",
+   "example": "010 234567"
+  },
+  "RU": {
+   "calling_code": 7,
+   "national_prefix": "8",
+   "example": "8 (301) 123-45-67"
+  },
+  "RW": {
+   "calling_code": 250,
+   "national_prefix": "0",
+   "example": "250 123 456"
+  },
+  "SA": {
+   "calling_code": 966,
+   "national_prefix": "0",
+   "example": "011 234 5678"
+  },
+  "SB": {
+   "calling_code": 677,
+   "national_prefix": "",
+   "example": "40123"
+  },
+  "SC": {
+   "calling_code": 248,
+   "national_prefix": "",
+   "example": "4 217 123"
+  },
+  "SD": {
+   "calling_code": 249,
+   "national_prefix": "0",
+   "example": "015 312 3456"
+  },
+  "SE": {
+   "calling_code": 46,
+   "national_prefix": "0",
+   "example": "08-12 34 56"
+  },
+  "SG": {
+   "calling_code": 65,
+   "national_prefix": "",
+   "example": "6123 4567"
+  },
+  "SH": {
+   "calling_code": 290,
+   "national_prefix": "",
+   "example": "22158"
+  },
+  "SI": {
+   "calling_code": 386,
+   "national_prefix": "0",
+   "example": "(01) 234 56 78"
+  },
+  "SJ": {
+   "calling_code": 47,
+   "national_prefix": "",
+   "example": "79 12 34 56"
+  },
+  "SK": {
+   "calling_code": 421,
+   "national_prefix": "0",
+   "example": "02 212 345 67"
+  },
+  "SL": {
+   "calling_code": 232,
+   "national_prefix": "0",
+   "example": "(022) 221234"
+  },
+  "SM": {
+   "calling_code": 378,
+   "national_prefix": "",
+   "example": "0549 886377"
+  },
+  "SN": {
+   "calling_code": 221,
+   "national_prefix": "",
+   "example": "30 101 23 45"
+  },
+  "SO": {
+   "calling_code": 252,
+   "national_prefix": "0",
+   "example": "4 012345"
+  },
+  "SR": {
+   "calling_code": 597,
+   "national_prefix": "",
+   "example": "211-234"
+  },
+  "SS": {
+   "calling_code": 211,
+   "national_prefix": "0",
+   "example": "0181 234 567"
+  },
+  "ST": {
+   "calling_code": 239,
+   "national_prefix": "",
+   "example": "222 1234"
+  },
+  "SV": {
+   "calling_code": 503,
+   "national_prefix": "",
+   "example": "2123 4567"
+  },
+  "SX": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(721) 542-5678"
+  },
+  "SY": {
+   "calling_code": 963,
+   "national_prefix": "0",
+   "example": "011 234 5678"
+  },
+  "SZ": {
+   "calling_code": 268,
+   "national_prefix": "",
+   "example": "2217 1234"
+  },
+  "TA": {
+   "calling_code": 290,
+   "national_prefix": "",
+   "example": "8999"
+  },
+  "TC": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(649) 712-1234"
+  },
+  "TD": {
+   "calling_code": 235,
+   "national_prefix": "",
+   "example": "22 50 12 34"
+  },
+  "TG": {
+   "calling_code": 228,
+   "national_prefix": "",
+   "example": "22 21 23 45"
+  },
+  "TH": {
+   "calling_code": 66,
+   "national_prefix": "0",
+   "example": "02 123 4567"
+  },
+  "TJ": {
+   "calling_code": 992,
+   "national_prefix": "",
+   "example": "372 12 3456"
+  },
+  "TK": {
+   "calling_code": 690,
+   "national_prefix": "",
+   "example": "3101"
+  },
+  "TL": {
+   "calling_code": 670,
+   "national_prefix": "",
+   "example": "211 2345"
+  },
+  "TM": {
+   "calling_code": 993,
+   "national_prefix": "8",
+   "example": "(8 12) 34-56-78"
+  },
+  "TN": {
+   "calling_code": 216,
+   "national_prefix": "",
+   "example": "30 010 123"
+  },
+  "TO": {
+   "calling_code": 676,
+   "national_prefix": "",
+   "example": "20-123"
+  },
+  "TR": {
+   "calling_code": 90,
+   "national_prefix": "0",
+   "example": "(0212) 345 67 89"
+  },
+  "TT": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(868) 221-1234"
+  },
+  "TV": {
+   "calling_code": 688,
+   "national_prefix": "",
+   "example": "20 123"
+  },
+  "TW": {
+   "calling_code": 886,
+   "national_prefix": "0",
+   "example": "02 2123 4567"
+  },
+  "TZ": {
+   "calling_code": 255,
+   "national_prefix": "0",
+   "example": "022 234 5678"
+  },
+  "UA": {
+   "calling_code": 380,
+   "national_prefix": "0",
+   "example": "03112 34567"
+  },
+  "UG": {
+   "calling_code": 256,
+   "national_prefix": "0",
+   "example": "031 2345678"
+  },
+  "US": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(201) 555-0123"
+  },
+  "UY": {
+   "calling_code": 598,
+   "national_prefix": "0",
+   "example": "2123 1234"
+  },
+  "UZ": {
+   "calling_code": 998,
+   "national_prefix": "",
+   "example": "66 905 01 23"
+  },
+  "VA": {
+   "calling_code": 39,
+   "national_prefix": "",
+   "example": "06 6981 2345"
+  },
+  "VC": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(784) 266-1234"
+  },
+  "VE": {
+   "calling_code": 58,
+   "national_prefix": "0",
+   "example": "0212-1234567"
+  },
+  "VG": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(284) 229-1234"
+  },
+  "VI": {
+   "calling_code": 1,
+   "national_prefix": "1",
+   "example": "(340) 642-1234"
+  },
+  "VN": {
+   "calling_code": 84,
+   "national_prefix": "0",
+   "example": "0210 1234 567"
+  },
+  "VU": {
+   "calling_code": 678,
+   "national_prefix": "",
+   "example": "22123"
+  },
+  "WF": {
+   "calling_code": 681,
+   "national_prefix": "",
+   "example": "72 12 34"
+  },
+  "WS": {
+   "calling_code": 685,
+   "national_prefix": "",
+   "example": "22123"
+  },
+  "XK": {
+   "calling_code": 383,
+   "national_prefix": "0",
+   "example": "028 012 345"
+  },
+  "YE": {
+   "calling_code": 967,
+   "national_prefix": "0",
+   "example": "01 234 567"
+  },
+  "YT": {
+   "calling_code": 262,
+   "national_prefix": "0",
+   "example": "0269 60 12 34"
+  },
+  "ZA": {
+   "calling_code": 27,
+   "national_prefix": "0",
+   "example": "010 123 4567"
+  },
+  "ZM": {
+   "calling_code": 260,
+   "national_prefix": "0",
+   "example": "0211 234 567"
+  },
+  "ZW": {
+   "calling_code": 263,
+   "national_prefix": "0",
+   "example": "(020) 2012345"
+  }
+ }
+}

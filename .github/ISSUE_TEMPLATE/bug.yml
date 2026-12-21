@@ -1,0 +1,20 @@
+name: Bug
+description: Crash or wrong behaviour
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: {label: geosint --version}
+    validations: {required: true}
+  - type: input
+    id: platform
+    attributes: {label: OS and Python version}
+    validations: {required: true}
+  - type: textarea
+    id: command
+    attributes: {label: Command, render: shell}
+    validations: {required: true}
+  - type: textarea
+    id: output
+    attributes: {label: Output or traceback, description: Remove keys and private paths., render: text}
+    validations: {required: true}

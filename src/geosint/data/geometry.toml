@@ -1,0 +1,27 @@
+# Geometry measured in the photo and the camera position solved from it. Tunable values only.
+
+[lens]
+fov_min = 35.0      # horizontal field of view range tried when the file gives no focal length, degrees
+fov_max = 90.0
+fov_step = 5.0
+fov_assumed = 60.0  # used for distances when the file gives no focal length (stated as an assumption)
+sensor_width_35mm = 36.0
+
+[solve]
+min_lines = 3             # sight lines needed without a heading from elsewhere
+min_lines_generic = 4     # sight lines needed when none of them is a unique, named feature
+min_apart_m = 15.0        # two points closer than this are one feature
+min_spread_deg = 8.0      # sight lines must span at least this much of the view
+max_range_m = 3000.0      # a feature further than this is not resolved in a photo box
+grid = 61                 # positions per side of each search square, unique features
+grid_generic = 41         # positions per side when instances must be chosen
+heading_step_deg = 2.0    # heading scan step when instances must be chosen
+max_instances = 25        # nearest instances of a generic feature considered per sight line
+sigma_floor_deg = 0.75    # the least uncertainty of one sight line
+max_rms_deg = 4.0         # a fit with a larger angle error is no fix
+heading_sigma_deg = 5.0   # uncertainty of a heading from the skyline fit
+chi_band = 4.0            # positions within this much chi-square of the best are inside the error radius
+max_radius_m = 250.0      # with generic features: a wider error radius means other instances fit as well, so no fix
+
+[search]
+w_geometry = 4.0          # bits added to a region search point whose objects sit at the bearings the photo shows

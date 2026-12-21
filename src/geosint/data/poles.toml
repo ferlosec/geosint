@@ -1,0 +1,20 @@
+# Utility poles. Curated; each entry cites its source.
+[meta]
+title = "utility poles"
+licence = "CC-BY-SA-4.0 (facts from Wikipedia, cited per entry)"
+updated = "2026-12-21"
+
+[[cue]]
+id = "stobie_pole"
+label = "Stobie pole (two steel joists with concrete between)"
+countries = ["AU"]
+weight = 0.8
+source = "https://en.wikipedia.org/wiki/Utility_pole"
+
+[[cue]]
+id = "pole_step_brackets"
+label = "climbing step brackets up the pole"
+countries = ["GB"]
+weight = 0.2
+note = "Not allowed on new poles in the United States."
+source = "https://en.wikipedia.org/wiki/Utility_pole"

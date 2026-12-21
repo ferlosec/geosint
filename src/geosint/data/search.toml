@@ -1,0 +1,39 @@
+# Region search: find possible camera points across a region instead of checking named places only.
+# Every value here is a setting the analyst can change; none is tied to a place.
+
+[region]
+default_km = 10.0   # search radius around the seed place when nothing narrower is known
+min_km = 2.0
+max_km = 25.0       # wider regions exceed what one Overpass query returns in time
+
+[sample]
+view_m = 300.0      # a mapped object this close to a point can be in the photo
+min_share = 0.5     # a point must have at least this share of the clue features in view
+dedupe_m = 500.0    # points closer than this are one place: the best one is kept
+keep = 3            # best points passed to the normal checks
+
+[score]
+max_bits = 8.0      # rarity of one feature, in bits, is capped here
+detail = 10         # best points that also get land cover, terrain and horizon checks
+w_nature = 1.0      # bits added per land cover, climate, terrain or water MATCH; taken per CONFLICT
+w_skyline = 3.0     # bits added at the horizon correlation
+
+[budget]
+seconds = 180.0     # the search stops here and keeps what it has
+requests = 40       # network requests the search may send
+max_objects = 20000 # map objects read from the region (memory: about 100 bytes each)
+max_points = 4000   # points sampled
+overpass_timeout = 90
+
+[skyline]
+# skyline scan: the ridge line in the photo fitted at camera points across the region
+max_radius_km = 10.0    # the scan covers at most this radius around the region centre
+horizon_km = 30.0       # terrain read this far from each point
+step_m = 500.0          # spacing of the scanned points
+max_tiles_across = 9    # elevation tiles across the scanned block (zoom 11, about 76 m per pixel)
+coarse_columns = 96     # the ridge line is thinned to this many columns for the first pass
+refine = 25             # best points of the first pass fitted again in full, with camera roll
+dedupe_m = 1000.0       # fits closer than this are one place
+keep = 3                # fits kept: drawn on the photo, the strong ones become possible places
+seconds = 120.0         # the scan stops here and keeps what it has
+unique_gap = 0.03       # the best fit becomes a possible place only if it beats the next distinct fit by this much

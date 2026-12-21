@@ -1,0 +1,19 @@
+{
+  "provider": "demo data",
+  "model": "hand-labelled",
+  "note": "Clue set written once from the image by hand, in the provider output schema. Stands in for model output so the case runs without keys.",
+  "output": {
+    "clues": [
+      {"kind": "skyline", "label": "jagged limestone ridge with snow patches on the horizon", "confidence": 0.7, "bbox": [0.06, 0.38, 0.80, 0.52], "osm": []},
+      {"kind": "vegetation", "label": "spruce and beech forest", "confidence": 0.7, "bbox": [0.0, 0.40, 1.0, 1.0], "osm": ["forest"]},
+      {"kind": "terrain", "label": "forested ridge, viewpoint above a hazy valley", "confidence": 0.6, "bbox": [0.15, 0.60, 0.75, 0.95], "osm": []}
+    ],
+    "sun": {"shadows_visible": false, "sun_elevation_deg": null},
+    "weather": {"sky": "clear", "ground": "unknown", "precipitation": false, "foliage": "full"},
+    "scene": "mountain",
+    "candidates": [
+      {"name": "Julian Alps, Slovenia", "country_code": "SI", "lat": null, "lon": null, "confidence": 0.4, "reason": "limestone ridge profile, mixed forest"},
+      {"name": "Kamnik-Savinja Alps, Slovenia", "country_code": "SI", "lat": null, "lon": null, "confidence": 0.2, "reason": "limestone ridge"}
+    ]
+  }
+}

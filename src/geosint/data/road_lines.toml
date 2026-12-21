@@ -1,0 +1,35 @@
+# Road surface markings. Curated; each entry cites its source.
+[meta]
+title = "road markings"
+licence = "CC-BY-SA-4.0 (facts from Wikipedia, cited per entry)"
+updated = "2026-12-21"
+
+[[cue]]
+id = "yellow_centre_line"
+label = "yellow centre line separating opposing traffic"
+countries = ["US", "CA", "MX", "BR", "CO", "PE", "EC", "BO", "PY", "GT", "HN", "SV", "NI", "CR", "PA", "CU", "DO", "NO", "KR"]
+weight = 0.6
+note = "Most of the Americas; not Venezuela; Chile, Argentina, Uruguay only in some cases. Norway in Europe. South Korea."
+source = "https://en.wikipedia.org/wiki/Road_surface_marking"
+
+[[cue]]
+id = "yellow_no_passing_line"
+label = "yellow line only where passing is prohibited"
+countries = ["FI", "AR", "UY", "NZ", "PH"]
+weight = 0.4
+source = "https://en.wikipedia.org/wiki/Road_surface_marking"
+
+[[cue]]
+id = "white_centre_line"
+label = "white centre line separating opposing traffic"
+countries = ["AT", "BE", "BG", "CH", "CZ", "DE", "DK", "EE", "ES", "FR", "GB", "GR", "HR", "HU", "IE", "IL", "IT", "LT", "LU", "LV", "NL", "PL", "PT", "RO", "RS", "RU", "SE", "SI", "SK", "AU", "VE", "CL"]
+weight = 0.3
+note = "Default in most of Europe and Australia."
+source = "https://en.wikipedia.org/wiki/Road_surface_marking"
+
+[[cue]]
+id = "yellow_edge_line"
+label = "yellow edge (shoulder) line, white centre"
+countries = ["IE", "IL"]
+weight = 0.6
+source = "https://en.wikipedia.org/wiki/Road_surface_marking"

@@ -1,0 +1,133 @@
+# Hosted vision model providers, in the order they run by default. No model names: each provider's
+# usable models are read from its model-list API at run time, kept when they accept images, and
+# ranked by a scored test (clues/catalog.py).
+#
+# api: the request format (gemini, openai = OpenAI chat completions, anthropic, ollama)
+# models: model-list endpoint. list_key: JSON key holding the list. id: field with the model id (strip: prefix removed)
+# require: dotted field -> value a usable model must have ("[x]" means the field is a list holding x)
+# sort: fields, largest first, that order models before the test (newest, then largest output)
+# trains: false only when the provider's terms say inputs are not used for training; sensitive mode keeps those
+# terms: one line, from the source below
+#
+# checked: 2026-12-21
+# Gemini terms: https://aistudio.google.com/docs/terms ("Unpaid Services", "How Google Uses Your Data")
+# Groq: https://console.groq.com/docs/your-data
+# Mistral: https://legal.mistral.ai/terms/commercial-terms-of-service section 4.2; models: https://docs.mistral.ai/api/endpoint/models
+# OpenRouter: https://openrouter.ai/docs/features/privacy-and-logging; models: https://openrouter.ai/docs/api-reference/list-available-models
+# OpenAI: https://openai.com/enterprise-privacy
+# Anthropic: https://www.anthropic.com/legal/commercial-terms section B
+# GitHub Models is not listed: retired on 2026-07-30 (https://docs.github.com/en/github-models).
+updated = "2026-12-21"
+
+[[provider]]
+id = "gemini"
+label = "Gemini"
+api = "gemini"
+env = ["GEMINI_API_KEY", "GOOGLE_API_KEY"]
+cost = "free tier"
+signup = "https://aistudio.google.com/apikey"
+adds = "First read and clues; Google Search grounding resolves signs, brands and landmarks to cited sources."
+terms = "Free tier: Google uses inputs and responses to improve its products (not in the EEA, Switzerland or UK). Paid tier: not used."
+trains = true
+grounding = "google_search"
+chat = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+models = "https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000"
+list_key = "models"
+id_field = "name"
+strip = "models/"
+require = { supportedGenerationMethods = "[generateContent]" }
+sort = ["outputTokenLimit", "inputTokenLimit"]
+
+[[provider]]
+id = "groq"
+label = "Groq"
+api = "openai"
+env = ["GROQ_API_KEY"]
+cost = "free tier"
+signup = "https://console.groq.com/keys"
+adds = "First read and clues from vision models hosted by Groq."
+terms = "Inference data is not retained by default; the terms do not state whether it is used for training."
+chat = "https://api.groq.com/openai/v1/chat/completions"
+models = "https://api.groq.com/openai/v1/models"
+list_key = "data"
+id_field = "id"
+require = {}
+sort = ["created", "context_window"]
+
+[[provider]]
+id = "mistral"
+label = "Mistral"
+api = "openai"
+image_url_string = true
+env = ["MISTRAL_API_KEY"]
+cost = "free tier"
+signup = "https://console.mistral.ai/api-keys"
+adds = "First read and clues from Mistral vision models."
+terms = "Not used for training unless the account's training setting allows it (Commercial Terms 4.2)."
+chat = "https://api.mistral.ai/v1/chat/completions"
+models = "https://api.mistral.ai/v1/models"
+list_key = "data"
+id_field = "id"
+require = { "capabilities.vision" = true }
+sort = ["created"]
+
+[[provider]]
+id = "openrouter"
+label = "OpenRouter"
+api = "openai"
+env = ["OPENROUTER_API_KEY"]
+cost = "free models"
+signup = "https://openrouter.ai/settings/keys"
+adds = "First read and clues from free hosted models; only models priced at zero that accept images."
+terms = "Training depends on the provider that serves each model; free models follow their own account privacy setting."
+chat = "https://openrouter.ai/api/v1/chat/completions"
+models = "https://openrouter.ai/api/v1/models"
+list_key = "data"
+id_field = "id"
+require = { "architecture.input_modalities" = "[image]", "architecture.output_modalities" = "[text]", "pricing.prompt" = "0", "pricing.completion" = "0" }
+sort = ["created", "context_length"]
+
+[[provider]]
+id = "openai"
+label = "OpenAI"
+api = "openai"
+env = ["OPENAI_API_KEY"]
+cost = "paid"
+signup = "https://platform.openai.com/api-keys"
+adds = "First read and clues from a paid model."
+terms = "API inputs are not used for training unless the account opts in."
+trains = false
+chat = "https://api.openai.com/v1/chat/completions"
+models = "https://api.openai.com/v1/models"
+list_key = "data"
+id_field = "id"
+require = {}
+sort = ["created"]
+
+[[provider]]
+id = "anthropic"
+label = "Anthropic"
+api = "anthropic"
+env = ["ANTHROPIC_API_KEY"]
+cost = "paid"
+signup = "https://console.anthropic.com/settings/keys"
+adds = "First read and clues from a paid model."
+terms = "Commercial terms: Anthropic may not train models on API content."
+trains = false
+chat = "https://api.anthropic.com/v1/messages"
+models = "https://api.anthropic.com/v1/models?limit=100"
+list_key = "data"
+id_field = "id"
+require = {}
+sort = ["created_at"]
+
+[[provider]]
+id = "ollama"
+label = "Ollama"
+api = "ollama"
+env = []
+cost = "local"
+signup = "https://ollama.com/download"
+adds = "A vision model on this machine, the default: no key needed. Runs whenever Ollama answers; keyed providers join it."
+terms = "Runs on this machine; the image does not leave it."
+trains = false

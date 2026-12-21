@@ -1,0 +1,262 @@
+# Generator signatures. A match on any of these is a declaration made by the file itself.
+# field: glob over metadata field names (PNG:*, XMP:*, EXIF:*, IPTC:*, C2PA:*).
+# regex: case-insensitive. model / hash / lora: optional capture regexes.
+# Refreshed by `geosint --update`. Every entry cites where the format is defined.
+
+[meta]
+title = "geosint generator signatures"
+licence = "CC0-1.0"
+updated = "2026-12-21"
+url = "https://raw.githubusercontent.com/ferlosec/geosint/main/src/geosint/data/generators.toml"
+
+[[pattern]]
+id = "a1111-parameters"
+field = "PNG:parameters"
+regex = '(^|\n)Steps: \d+, Sampler: '
+generator = "Stable Diffusion"
+tool = "AUTOMATIC1111 WebUI / Forge"
+vendor = "Stability AI or derivative checkpoint"
+model = 'Model: ([^,\n]+)'
+hash = 'Model hash: ([0-9a-fA-F]+)'
+lora = '<lora:([^:>]+)'
+source = "https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/master/modules/processing.py"
+
+[[pattern]]
+id = "fooocus"
+field = "PNG:*"
+regex = '"?(fooocus|Fooocus)'
+generator = "Stable Diffusion XL"
+tool = "Fooocus"
+vendor = "Stability AI or derivative checkpoint"
+model = '"base_model": "([^"]+)"|Base Model: ([^,\n]+)'
+source = "https://github.com/lllyasviel/Fooocus/blob/main/modules/meta_parser.py"
+
+[[pattern]]
+id = "comfyui"
+field = "PNG:prompt"
+regex = '"class_type"\s*:'
+generator = "Stable Diffusion family"
+tool = "ComfyUI"
+vendor = "checkpoint named in workflow"
+model = '"ckpt_name"\s*:\s*"([^"]+)"|"unet_name"\s*:\s*"([^"]+)"'
+lora = '"lora_name"\s*:\s*"([^"]+)"'
+source = "https://github.com/comfyanonymous/ComfyUI/blob/master/nodes.py"
+
+[[pattern]]
+id = "comfyui-workflow"
+field = "PNG:workflow"
+regex = '"nodes"\s*:'
+generator = "Stable Diffusion family"
+tool = "ComfyUI"
+vendor = "checkpoint named in workflow"
+model = '"(?:ckpt_name|unet_name)"[^\]]*?"([^"]+\.(?:safetensors|ckpt|gguf))"|"([^"]+\.(?:safetensors|ckpt))"'
+source = "https://github.com/comfyanonymous/ComfyUI/blob/master/nodes.py"
+
+[[pattern]]
+id = "invokeai"
+field = "PNG:*"
+regex = 'invokeai|"app_version"|sd-metadata'
+generator = "Stable Diffusion family"
+tool = "InvokeAI"
+vendor = "checkpoint named in metadata"
+model = '"model_name"\s*:\s*"([^"]+)"|"name"\s*:\s*"([^"]+)"'
+source = "https://github.com/invoke-ai/InvokeAI"
+
+[[pattern]]
+id = "invokeai-chunk"
+field = "PNG:invokeai_metadata"
+regex = '.'
+generator = "Stable Diffusion family"
+tool = "InvokeAI"
+vendor = "checkpoint named in metadata"
+model = '"name"\s*:\s*"([^"]+)"'
+source = "https://github.com/invoke-ai/InvokeAI"
+
+[[pattern]]
+id = "novelai"
+field = "PNG:Software"
+regex = '^NovelAI'
+generator = "NovelAI Diffusion"
+tool = "NovelAI"
+vendor = "Anlatan (NovelAI)"
+model = 'Source: (.+)'
+source = "https://github.com/NovelAI/novelai-image-metadata"
+
+[[pattern]]
+id = "novelai-source"
+field = "PNG:Source"
+regex = '^(NovelAI|Stable Diffusion)'
+generator = "NovelAI Diffusion"
+tool = "NovelAI"
+vendor = "Anlatan (NovelAI)"
+model = '(.+)'
+source = "https://github.com/NovelAI/novelai-image-metadata"
+
+[[pattern]]
+id = "c2pa-openai"
+field = "C2PA:generator"
+regex = 'openai|chatgpt|dall.?e|gpt-image|sora'
+generator = "OpenAI image model"
+tool = "ChatGPT / OpenAI API"
+vendor = "OpenAI"
+model = '(gpt-image[-\w.]*|dall.?e[-\s]?\d|sora[-\w]*)'
+source = "https://help.openai.com/en/articles/8912793-c2pa-in-chatgpt-images"
+
+[[pattern]]
+id = "c2pa-firefly"
+field = "C2PA:generator"
+regex = 'firefly'
+generator = "Adobe Firefly"
+tool = "Adobe Firefly"
+vendor = "Adobe"
+model = '(Firefly[\w .-]*)'
+source = "https://helpx.adobe.com/firefly/get-set-up/learn-the-basics/content-credentials-overview.html"
+
+[[pattern]]
+id = "c2pa-microsoft"
+field = "C2PA:generator"
+regex = 'microsoft|bing image creator|designer'
+generator = "Microsoft image generation"
+tool = "Microsoft Designer / Bing Image Creator"
+vendor = "Microsoft"
+source = "https://c2pa.org/specifications/"
+
+[[pattern]]
+id = "c2pa-google"
+field = "C2PA:generator"
+regex = 'google|imagen|gemini|nano.?banana'
+generator = "Google image model"
+tool = "Google"
+vendor = "Google"
+model = '(imagen[-\w.]*|gemini[-\w.]*)'
+source = "https://c2pa.org/specifications/"
+
+[[pattern]]
+id = "midjourney"
+field = "*"
+regex = '\bmidjourney\b'
+generator = "Midjourney"
+tool = "Midjourney"
+vendor = "Midjourney"
+model = '\b(v ?\d+(?:\.\d+)?|niji[ -]?\d*)\b'
+source = "https://docs.midjourney.com/"
+
+[[pattern]]
+id = "google-credit"
+field = "*"
+regex = 'Made with Google AI'
+generator = "Google image model"
+tool = "Google"
+vendor = "Google"
+source = "https://iptc.org/standards/photo-metadata/iptc-standard/"
+
+[[pattern]]
+id = "dalle-string"
+field = "*"
+regex = '\bdall.?e[- ]?[23]\b|\bgpt-image-\d'
+generator = "OpenAI image model"
+tool = "OpenAI"
+vendor = "OpenAI"
+model = '(dall.?e[- ]?[23]|gpt-image-[\w.]+)'
+source = "https://platform.openai.com/docs/guides/image-generation"
+
+[[pattern]]
+id = "software-sd"
+field = "EXIF:Software|XMP:xmp:CreatorTool"
+regex = 'stable diffusion|stablediffusion|sdxl|flux\.1|leonardo\.ai|ideogram|firefly|runway'
+generator = "named in Software / CreatorTool"
+tool = "named in Software / CreatorTool"
+vendor = "named in Software / CreatorTool"
+model = '(.+)'
+source = "https://exiftool.org/TagNames/EXIF.html"
+
+# IPTC Digital Source Type terms that declare generative origin.
+[[digital_source_type]]
+term = "trainedAlgorithmicMedia"
+meaning = "created by a model trained on sampled content"
+declared = true
+source = "https://cv.iptc.org/newscodes/digitalsourcetype/"
+
+[[digital_source_type]]
+term = "compositeWithTrainedAlgorithmicMedia"
+meaning = "composite including generative model output"
+declared = true
+source = "https://cv.iptc.org/newscodes/digitalsourcetype/"
+
+[[digital_source_type]]
+term = "algorithmicMedia"
+meaning = "created purely by an algorithm, not from sampled training data"
+declared = true
+source = "https://cv.iptc.org/newscodes/digitalsourcetype/"
+
+[[digital_source_type]]
+term = "compositeSynthetic"
+meaning = "composite that includes synthetic elements"
+declared = true
+source = "https://cv.iptc.org/newscodes/digitalsourcetype/"
+
+[[digital_source_type]]
+term = "digitalCapture"
+meaning = "captured from a real-life scene by a digital camera"
+declared = false
+source = "https://cv.iptc.org/newscodes/digitalsourcetype/"
+
+# DWT-DCT watermarks embedded by open-source pipelines (decodable offline).
+[[watermark]]
+id = "sdxl"
+method = "dwtDct"
+bits = "101100111110110010010000011110111011000110011110"
+generator = "Stable Diffusion XL"
+vendor = "Stability AI (diffusers / generative-models reference pipeline)"
+source = "https://github.com/huggingface/diffusers/blob/main/src/diffusers/pipelines/stable_diffusion_xl/watermark.py"
+
+[[watermark]]
+id = "sd1"
+method = "dwtDct"
+text = "StableDiffusionV1"
+generator = "Stable Diffusion 1.x"
+vendor = "Stability AI / CompVis reference txt2img script"
+source = "https://github.com/CompVis/stable-diffusion/blob/main/scripts/txt2img.py"
+
+# Edit traces in Software / CreatorTool. Presence means the file passed through an editor.
+[[editor]]
+regex = 'photoshop|gimp|lightroom|affinity|pixelmator|snapseed|picsart|canva|capture one|darktable|luminar|facetune|photopea|paint\.net'
+source = "https://exiftool.org/TagNames/EXIF.html"
+
+# Checkpoint names -> model family, for naming the generator.
+[[model_family]]
+regex = 'sd_xl|sdxl'
+family = "Stable Diffusion XL"
+vendor = "Stability AI"
+source = "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0"
+
+[[model_family]]
+regex = 'sd3|stable.?diffusion.?3'
+family = "Stable Diffusion 3"
+vendor = "Stability AI"
+source = "https://huggingface.co/stabilityai/stable-diffusion-3-medium"
+
+[[model_family]]
+regex = 'v2-1|sd-?2\.?1|sd21|v2-0'
+family = "Stable Diffusion 2"
+vendor = "Stability AI"
+source = "https://huggingface.co/stabilityai/stable-diffusion-2-1"
+
+[[model_family]]
+regex = 'v1-5|v1-4|sd-?v?1[.-]?[45]|sd15'
+family = "Stable Diffusion 1.x"
+vendor = "Stability AI / Runway / CompVis"
+source = "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5"
+
+[[model_family]]
+regex = 'flux'
+family = "FLUX.1"
+vendor = "Black Forest Labs"
+source = "https://huggingface.co/black-forest-labs/FLUX.1-dev"
+
+# Words that appear in camera and phone firmware Software strings. A Software value made of other
+# whole words (four letters or more) names a program that saved the file after the camera did.
+[firmware]
+words = ["firmware", "version", "ver", "camera", "digital", "android", "build", "release", "stock", "photos", "gallery", "miui", "hyperos", "oneui", "coloros", "harmonyos", "emui", "oxygenos", "funtouch", "realme", "magicos", "ipados"]
+os_source = "phone OS names written by stock camera apps (MIUI, HyperOS, One UI, ColorOS, HarmonyOS, EMUI, OxygenOS, Funtouch OS, realme UI, MagicOS)"
+source = "EXIF 2.32 (CIPA DC-008) tag 0x0131 Software: firmware name and version of the capture device"

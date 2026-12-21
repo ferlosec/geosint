@@ -1,0 +1,24 @@
+{
+ "built": "2026-12-21",
+ "size": 190,
+ "requested": 200,
+ "seed": 0,
+ "query": "incategory:\"Quality_images\" filetype:bitmap",
+ "source": "Wikimedia Commons Quality images with a camera location (Commons:Quality images, Commons API)",
+ "area": "ESA WorldCover 10 m 2021 v200, class 50 built-up, Zanaga et al. 2022, doi:10.5281/zenodo.7254221 (CC BY 4.0)",
+ "continents_source": "Unicode CLDR territory containment, data/continents.json",
+ "areas": {
+  "urban": 77,
+  "suburban_rural": 53,
+  "landscape": 60
+ },
+ "continents": {
+  "Africa": 31,
+  "Asia": 46,
+  "Europe": 33,
+  "North America": 32,
+  "Oceania": 23,
+  "South America": 25
+ },
+ "note": "Commons random order cannot be seeded; this manifest is the frozen dataset."
+}

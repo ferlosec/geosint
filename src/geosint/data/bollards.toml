@@ -1,0 +1,26 @@
+# Bollards, road studs and raised pavement markers. Curated; each entry cites its source.
+[meta]
+title = "bollards and road studs"
+licence = "CC-BY-SA-4.0 (facts from Wikipedia, cited per entry)"
+updated = "2026-12-21"
+
+[[cue]]
+id = "blue_hydrant_marker"
+label = "blue raised pavement marker near road centre (fire hydrant)"
+countries = ["US", "CA", "TH"]
+weight = 0.4
+source = "https://en.wikipedia.org/wiki/Raised_pavement_marker"
+
+[[cue]]
+id = "botts_dots"
+label = "Botts' dots (low round non-reflective lane dots)"
+countries = ["US"]
+weight = 0.4
+source = "https://en.wikipedia.org/wiki/Raised_pavement_marker"
+
+[[cue]]
+id = "cats_eyes"
+label = "cat's eyes road studs in rubber housing"
+countries = ["GB", "IE", "HK"]
+weight = 0.3
+source = "https://en.wikipedia.org/wiki/Raised_pavement_marker"

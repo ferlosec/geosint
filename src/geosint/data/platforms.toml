@@ -1,0 +1,49 @@
+# Traces a sharing platform or app leaves in file names and metadata.
+# A match says the file passed through that platform, which re-encodes and strips metadata.
+# File name conventions are observed defaults; users can rename files. Each entry cites its basis.
+[meta]
+title = "Platform traces"
+licence = "CC0-1.0"
+updated = "2026-12-21"
+
+[[trace]]
+id = "whatsapp-name"
+platform = "WhatsApp"
+field = "filename"
+pattern = '^IMG-\d{8}-WA\d{4}'
+source = "observed WhatsApp Android media naming: IMG-YYYYMMDD-WA####"
+
+[[trace]]
+id = "telegram-name"
+platform = "Telegram"
+field = "filename"
+pattern = '^photo_\d{4}-\d{2}-\d{2}_\d{2}-\d{2}-\d{2}'
+source = "observed Telegram Desktop export naming: photo_YYYY-MM-DD_HH-MM-SS"
+
+[[trace]]
+id = "signal-name"
+platform = "Signal"
+field = "filename"
+pattern = '^signal-\d{4}-\d{2}-\d{2}-\d{6}'
+source = "observed Signal export naming: signal-YYYY-MM-DD-HHMMSS"
+
+[[trace]]
+id = "meta-cdn-name"
+platform = "Facebook / Instagram"
+field = "filename"
+pattern = '^\d{6,}_\d{6,}_\d{6,}_[no]\.(jpe?g|webp|png)$'
+source = "observed Meta CDN file naming: <id>_<id>_<id>_n.jpg"
+
+[[trace]]
+id = "screenshot-name"
+platform = "Screenshot"
+field = "filename"
+pattern = '(?i)^(screenshot|screen shot|scr_|capture d.écran|bildschirmfoto)'
+source = "default screenshot names on Android, iOS, macOS, Windows"
+
+[[trace]]
+id = "facebook-iptc"
+platform = "Facebook"
+field = "IPTC:SpecialInstructions"
+pattern = '^FBMD'
+source = "Facebook writes an FBMD identifier into IPTC Special Instructions on re-encoded uploads"

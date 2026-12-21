@@ -1,0 +1,21 @@
+# Pixel checks in the File tab. Aids for the analyst's eye; none of them gives a verdict.
+
+[ela]
+quality = 90            # JPEG quality of the re-save
+
+[noise]
+block = 32              # pixels per side of a block
+min_level = 16          # blocks darker than this, or brighter than 255 - this, are left out (clipped: no noise to measure)
+odd_ratio = 2.0         # a block whose noise is this many times above or below the photo's median stands out
+flat_percentile = 60    # pixels with a gradient above this percentile of the photo are edges and are not measured
+min_flat_share = 0.25   # a block needs this share of measured pixels
+max_side = 2000         # the photo is measured at most this size
+
+[copy_move]
+max_side = 1600         # the photo is searched at most this size
+features = 5000         # ORB keypoints at most
+max_hamming = 40        # descriptors closer than this are the same patch
+ratio = 0.8             # the nearest other point must be this much closer than the next
+min_shift_px = 24       # two points closer than this are one patch, not a copy
+shift_bin_px = 6        # copies are grouped by their shift, in bins this wide
+min_pairs = 12          # a group needs this many matched points to be shown

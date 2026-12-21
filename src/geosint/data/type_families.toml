@@ -1,0 +1,123 @@
+# Type families: a named place matches the photo when its type is in a family the photo's clues can show.
+#
+# wikidata: family root classes. A place is in the family when its instance-of (P31) is the class or a
+#           subclass of it (P279*), asked from the Wikidata Query Service.
+# osm:      OpenStreetMap key=value tags of the family ("key=*" for any value).
+# kinds:    clue kinds (clues/prompt.py) that can show a member of the family.
+#
+# Sources: Wikidata class hierarchy, https://www.wikidata.org/wiki/Help:Basic_membership_properties (CC0);
+# OpenStreetMap Map Features, https://wiki.openstreetmap.org/wiki/Map_features (CC BY-SA 2.0).
+# Same family, different exact tag: a match with a small penalty (FAMILY_MATCH in verify/landmark.py).
+
+[meta]
+source = "Wikidata P31/P279 class hierarchy (CC0); OpenStreetMap wiki Map Features (CC BY-SA 2.0)"
+url = "https://wiki.openstreetmap.org/wiki/Map_features"
+updated = "2026-12-21"
+
+[family.worship]
+label = "place of worship"
+wikidata = ["Q24398318"]
+osm = ["amenity=place_of_worship", "building=church", "building=cathedral", "building=chapel", "building=mosque", "building=temple", "building=synagogue", "building=shrine"]
+kinds = ["building", "landmark", "skyline"]
+
+[family.fortification]
+label = "castle or fortification"
+wikidata = ["Q23413", "Q57821"]
+osm = ["historic=castle", "historic=fort", "historic=citadel", "historic=city_gate", "building=castle", "barrier=city_wall"]
+kinds = ["building", "landmark", "skyline"]
+
+[family.palace]
+label = "palace or large historic building"
+wikidata = ["Q16560", "Q1802963"]
+osm = ["historic=palace", "building=palace", "historic=manor", "historic=building"]
+kinds = ["building", "landmark"]
+
+[family.tower]
+label = "tower or tall building"
+wikidata = ["Q12518", "Q11303"]
+osm = ["man_made=tower", "building=tower", "tower:type=*", "building:levels=*"]
+kinds = ["building", "landmark", "skyline"]
+
+[family.bridge]
+label = "bridge"
+wikidata = ["Q12280"]
+osm = ["man_made=bridge", "bridge=*"]
+kinds = ["building", "landmark", "road", "water"]
+
+[family.monument]
+label = "monument or memorial"
+wikidata = ["Q4989906", "Q5003624", "Q860861"]
+osm = ["historic=monument", "historic=memorial", "tourism=artwork"]
+kinds = ["building", "landmark"]
+
+[family.museum]
+label = "museum or venue"
+wikidata = ["Q33506", "Q24354", "Q483110"]
+osm = ["tourism=museum", "amenity=theatre", "leisure=stadium", "amenity=arts_centre"]
+kinds = ["building", "landmark"]
+
+[family.station]
+label = "station, port or airport"
+wikidata = ["Q55488", "Q44782", "Q1248784"]
+osm = ["railway=station", "public_transport=station", "landuse=harbour", "aeroway=aerodrome"]
+kinds = ["building", "landmark", "landuse", "road"]
+
+[family.education]
+label = "university or school building"
+wikidata = ["Q3918", "Q875538"]
+osm = ["amenity=university", "amenity=college", "building=university"]
+kinds = ["building", "landmark"]
+
+[family.lighthouse]
+label = "lighthouse"
+wikidata = ["Q39715"]
+osm = ["man_made=lighthouse"]
+kinds = ["building", "landmark", "water"]
+
+[family.square]
+label = "square or street"
+wikidata = ["Q174782", "Q79007", "Q34442"]
+osm = ["place=square", "highway=pedestrian", "highway=*"]
+kinds = ["landuse", "road", "landmark", "building"]
+
+[family.park]
+label = "park or garden"
+wikidata = ["Q22698", "Q1107656", "Q39614"]
+osm = ["leisure=park", "leisure=garden", "landuse=cemetery", "amenity=grave_yard"]
+kinds = ["vegetation", "landuse", "landmark"]
+
+[family.water]
+label = "body of water"
+wikidata = ["Q15324", "Q12284", "Q12323", "Q34038"]
+osm = ["natural=water", "water=*", "waterway=*", "natural=bay", "natural=strait", "natural=wetland"]
+kinds = ["water", "landmark"]
+
+[family.coast]
+label = "coast, beach or island"
+wikidata = ["Q93352", "Q40080", "Q23442", "Q107679"]
+osm = ["natural=coastline", "natural=beach", "natural=cliff", "place=island", "place=islet"]
+kinds = ["water", "terrain", "landmark"]
+
+[family.mountain]
+label = "mountain, hill or valley"
+wikidata = ["Q8502", "Q54050", "Q46831", "Q39816", "Q133056", "Q8072", "Q35666"]
+osm = ["natural=peak", "natural=ridge", "natural=volcano", "natural=saddle", "natural=hill", "natural=valley", "mountain_pass=yes", "natural=glacier"]
+kinds = ["terrain", "landmark", "skyline"]
+
+[family.desert]
+label = "desert or dunes"
+wikidata = ["Q8514"]
+osm = ["natural=sand", "natural=desert", "natural=dune"]
+kinds = ["terrain", "landmark"]
+
+[family.forest]
+label = "forest or protected area"
+wikidata = ["Q4421", "Q473972"]
+osm = ["landuse=forest", "natural=wood", "boundary=protected_area", "boundary=national_park"]
+kinds = ["vegetation", "terrain", "landmark"]
+
+[family.cave]
+label = "cave or archaeological site"
+wikidata = ["Q35509", "Q839954"]
+osm = ["natural=cave_entrance", "historic=archaeological_site"]
+kinds = ["terrain", "landmark", "building"]

@@ -1,0 +1,26 @@
+{
+  "provider": "demo data",
+  "model": "hand-labelled",
+  "note": "Clue set written once from the image by hand, in the provider output schema. Stands in for model output so the case runs without keys.",
+  "output": {
+    "clues": [
+      {"kind": "text", "label": "shop sign", "value": "TelekomSlovenije", "confidence": 0.9, "bbox": [0.86, 0.66, 0.965, 0.70], "language": "sl", "script": "Latn", "osm": ["telecom_shop"], "attrs": {"brand": "Telekom Slovenije"}},
+      {"kind": "landmark", "label": "baroque cathedral, two bell towers and a green dome", "confidence": 0.8, "bbox": [0.29, 0.07, 0.65, 0.70], "osm": ["cathedral", "bell_tower"]},
+      {"kind": "infrastructure", "label": "open-air market stalls, green and white awnings", "confidence": 0.8, "bbox": [0.0, 0.65, 0.85, 0.92], "osm": ["marketplace"]},
+      {"kind": "infrastructure", "label": "stone bollards around a paved square", "confidence": 0.7, "bbox": [0.2, 0.86, 0.95, 0.98], "osm": ["square"]},
+      {"kind": "landmark", "label": "conical stone column", "confidence": 0.5, "bbox": [0.68, 0.46, 0.80, 0.98], "osm": []},
+      {"kind": "building", "label": "Central European baroque facades, steep tiled hip roofs", "confidence": 0.7, "bbox": [0.0, 0.3, 1.0, 0.6], "osm": []},
+      {"kind": "vegetation", "label": "Lombardy poplars", "confidence": 0.6, "bbox": [0.22, 0.23, 0.41, 0.70], "osm": []},
+      {"kind": "shadow", "label": "short shadows under bollards and stalls", "confidence": 0.6, "bbox": [0.05, 0.85, 0.95, 1.0], "osm": []}
+    ],
+    "sun": {"shadows_visible": true, "sun_elevation_deg": 55, "elevation_uncertainty_deg": 12, "shadow_direction_image": "left", "evidence": "bollard height vs shadow length"},
+    "weather": {"sky": "partly_cloudy", "ground": "dry", "precipitation": false, "foliage": "full"},
+    "scene": "urban",
+    "candidates": [
+      {"name": "Vodnikov trg, Ljubljana, Slovenia", "country_code": "SI", "lat": null, "lon": null, "confidence": 0.7, "reason": "Telekom Slovenije sign, cathedral towers, market stalls"},
+      {"name": "Ljubljana Cathedral, Ljubljana, Slovenia", "country_code": "SI", "lat": null, "lon": null, "confidence": 0.6, "reason": "twin towers and dome"},
+      {"name": "Glavni trg, Maribor, Slovenia", "country_code": "SI", "lat": null, "lon": null, "confidence": 0.25, "reason": "Slovenian old town square"},
+      {"name": "Dolac Market, Zagreb, Croatia", "country_code": "HR", "lat": null, "lon": null, "confidence": 0.15, "reason": "open-air market near a cathedral"}
+    ]
+  }
+}

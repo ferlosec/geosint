@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+geosint-out/
+.coverage
+src/geosint/demo/cache.new/
+bench/runs/
+bench/smoke/run/

@@ -1,0 +1,42 @@
+# Capture timestamps that cameras and apps write into file names. Named groups: y mo d, optional h mi s.
+# A file name is a weak claim: users rename files. Shown as "file name" date source, never above EXIF.
+# Each entry cites its basis; the WhatsApp, Telegram and Signal forms match data/platforms.toml.
+[meta]
+title = "File name date patterns"
+licence = "CC0-1.0"
+updated = "2026-12-21"
+
+[[pattern]]
+name = "Android camera"
+regex = '(?:^|[^0-9])(?:IMG|VID|PANO|MVIMG|BURST)_(?P<y>\d{4})(?P<mo>\d{2})(?P<d>\d{2})_(?P<h>\d{2})(?P<mi>\d{2})(?P<s>\d{2})'
+source = "AOSP Camera2 FileNamer: IMG_yyyyMMdd_HHmmss"
+
+[[pattern]]
+name = "Pixel camera"
+regex = '^PXL_(?P<y>\d{4})(?P<mo>\d{2})(?P<d>\d{2})_(?P<h>\d{2})(?P<mi>\d{2})(?P<s>\d{2})'
+source = "observed Google Pixel camera naming: PXL_yyyyMMdd_HHmmssSSS (UTC)"
+
+[[pattern]]
+name = "Screenshot"
+regex = '^Screenshot_(?P<y>\d{4})-?(?P<mo>\d{2})-?(?P<d>\d{2})[-_](?P<h>\d{2})-?(?P<mi>\d{2})-?(?P<s>\d{2})'
+source = "AOSP SystemUI screenshot naming: Screenshot_yyyyMMdd-HHmmss"
+
+[[pattern]]
+name = "WhatsApp"
+regex = '^IMG-(?P<y>\d{4})(?P<mo>\d{2})(?P<d>\d{2})-WA\d{4}'
+source = "observed WhatsApp Android media naming: IMG-YYYYMMDD-WA#### (date of receipt)"
+
+[[pattern]]
+name = "Telegram"
+regex = '^photo_(?P<y>\d{4})-(?P<mo>\d{2})-(?P<d>\d{2})_(?P<h>\d{2})-(?P<mi>\d{2})-(?P<s>\d{2})'
+source = "observed Telegram Desktop export naming: photo_YYYY-MM-DD_HH-MM-SS (date of export)"
+
+[[pattern]]
+name = "Signal"
+regex = '^signal-(?P<y>\d{4})-(?P<mo>\d{2})-(?P<d>\d{2})-(?P<h>\d{2})(?P<mi>\d{2})(?P<s>\d{2})'
+source = "observed Signal export naming: signal-YYYY-MM-DD-HHMMSS"
+
+[[pattern]]
+name = "date and time"
+regex = '(?:^|[^0-9])(?P<y>(?:19|20)\d{2})(?P<mo>[01]\d)(?P<d>[0-3]\d)[_-](?P<h>[0-2]\d)(?P<mi>[0-5]\d)(?P<s>[0-5]\d)(?:[^0-9]|$)'
+source = "common camera and phone convention yyyyMMdd_HHmmss"
